@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "78aca2c3-9b0b-4b95-a25e-5bd9d60319f2",
+    "startupId": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "investorId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "type": "interest",
+    "state": "MUTUAL_INTEREST",
+    "createdAt": "2026-03-04T01:01:44.634Z",
+    "updatedAt": "2026-03-04T01:01:44.676Z",
+    "investorInterest": true,
+    "timestamp": 1772586104637,
+    "startupInterest": true,
+    "accessGranted": true
+  },
+  {
+    "_id": "5694385e-43d8-44ea-835b-458f691940c0",
+    "investorId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "startupId": "",
+    "type": "call_outcome",
+    "callOutcome": "scheduled_followup",
+    "timestamp": "2026-03-04T02:11:28.201Z",
+    "createdAt": "2026-03-04T02:11:28.202Z"
+  }
+]

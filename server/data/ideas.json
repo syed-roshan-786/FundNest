@@ -1,0 +1,297 @@
+[
+  {
+    "_id": "772f4a87-9ed5-4a30-be57-83b4d1994626",
+    "title": "Solar-Powered Water Purification",
+    "description": "A low-cost, portable water purification system powered entirely by solar energy, designed for rural communities with limited access to clean water and electricity.",
+    "category": "Environmental",
+    "fundingGoal": 500000,
+    "equityOffered": 10,
+    "timeframe": "12 months",
+    "stage": "Prototype",
+    "postedDate": "2026-03-04T01:12:00.058Z",
+    "views": 120,
+    "likes": 46,
+    "status": "active",
+    "author": {
+      "name": "Arjun Patel",
+      "university": "IIT Bombay",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arjun"
+    },
+    "aiAnalysis": {
+      "startupScore": 85,
+      "successProbability": 78,
+      "riskLevel": "Medium",
+      "summary": [
+        "Strong environmental impact in rural sectors.",
+        "Scalable technology with low maintenance costs.",
+        "Potential for government partnerships and NGOs."
+      ],
+      "keywords": [
+        "Solar",
+        "Water",
+        "Sustainability",
+        "Rural Development"
+      ],
+      "financialProjections": {
+        "year1": {
+          "revenue": 200000,
+          "profit": -50000
+        },
+        "year2": {
+          "revenue": 800000,
+          "profit": 150000
+        },
+        "year3": {
+          "revenue": 2500000,
+          "profit": 600000
+        }
+      }
+    }
+  },
+  {
+    "_id": "d7bb1586-e8f2-444d-a382-dee44fe3ca3f",
+    "title": "AI-Driven Crop Monitoring",
+    "description": "Utilizing drone imagery and deep learning to provide farmers with real-time insights into crop health, pest infestations, and irrigation needs, optimizing yield and reducing waste.",
+    "category": "Agriculture",
+    "fundingGoal": 1200000,
+    "equityOffered": 15,
+    "timeframe": "18 months",
+    "stage": "Research",
+    "postedDate": "2026-03-04T01:12:00.065Z",
+    "views": 85,
+    "likes": 22,
+    "status": "active",
+    "author": {
+      "name": "Priya Sharma",
+      "university": "Punjab Agricultural University",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Priya"
+    },
+    "aiAnalysis": {
+      "startupScore": 72,
+      "successProbability": 68,
+      "riskLevel": "High",
+      "summary": [
+        "Advanced AI application in traditional industry.",
+        "High initial R&D costs for hardware and model training.",
+        "Large market potential in precision agriculture."
+      ],
+      "keywords": [
+        "AI",
+        "Drones",
+        "Agriculture",
+        "Deep Learning"
+      ],
+      "financialProjections": {
+        "year1": {
+          "revenue": 0,
+          "profit": -300000
+        },
+        "year2": {
+          "revenue": 500000,
+          "profit": -100000
+        },
+        "year3": {
+          "revenue": 4000000,
+          "profit": 1200000
+        }
+      }
+    }
+  },
+  {
+    "_id": "43b9aa00-dda3-4596-928c-635a7705ff1b",
+    "title": "VR-Based Medical Training",
+    "description": "An immersive virtual reality platform for medical students and surgeons to practice complex procedures in a risk-free environment, featuring haptic feedback and real-time performance analytics.",
+    "category": "Healthcare",
+    "fundingGoal": 2500000,
+    "equityOffered": 8,
+    "timeframe": "24 months",
+    "stage": "MVP",
+    "postedDate": "2026-03-04T01:12:00.065Z",
+    "views": 310,
+    "likes": 112,
+    "status": "active",
+    "author": {
+      "name": "Rahul Mehta",
+      "university": "AIIMS Delhi",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rahul"
+    },
+    "aiAnalysis": {
+      "startupScore": 92,
+      "successProbability": 84,
+      "riskLevel": "Low",
+      "summary": [
+        "Growing demand for remote and high-tech medical education.",
+        "Strong competitive advantage with haptic feedback integration.",
+        "Subscription-based revenue model for hospitals and universities."
+      ],
+      "keywords": [
+        "VR",
+        "Medical",
+        "Education",
+        "HealthTech"
+      ],
+      "financialProjections": {
+        "year1": {
+          "revenue": 1000000,
+          "profit": 200000
+        },
+        "year2": {
+          "revenue": 5000000,
+          "profit": 1500000
+        },
+        "year3": {
+          "revenue": 15000000,
+          "profit": 6000000
+        }
+      }
+    }
+  },
+  {
+    "_id": "1091c718-9f64-4082-91ec-3062f9a08b4e",
+    "id": "35e88e0e-3d01-41dc-91b6-ee3912e94ae9",
+    "title": "gen ai",
+    "description": "gen te h nology",
+    "category": "Technology",
+    "stage": "Research",
+    "fundingGoal": 100000,
+    "equityOffered": 12,
+    "timeframe": "6 months",
+    "status": "active",
+    "author": {
+      "name": "sai",
+      "id": "1772442766275",
+      "email": "sai@test.com",
+      "university": "Tech University",
+      "major": "Computer Science"
+    },
+    "submittedBy": "1772442766275",
+    "createdDate": "2026-03-04T01:14:52.412Z",
+    "lastUpdated": "2026-03-04T01:14:52.414Z",
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "views": 0,
+    "aiAnalysis": {
+      "domain": "Technology",
+      "summary": [
+        "gen te h nology"
+      ],
+      "keywords": [
+        "nology"
+      ],
+      "technologyKeywords": [
+        "nology"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198779,
+            "profit": -19878
+          },
+          "year2": {
+            "revenue": 671432,
+            "profit": 100715
+          },
+          "year3": {
+            "revenue": 2417870,
+            "profit": 725361
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.4,
+          "CAGR": 248.76,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "nology",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "gen te h nology",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T01:14:52.673Z",
+    "updatedAt": "2026-03-04T02:19:39.913Z"
+  },
+  {
+    "_id": "adfb0962-6260-45b7-9078-7628d75b25c7",
+    "title": "Test idea",
+    "description": "Test description",
+    "category": "Technology",
+    "fundingGoal": 100000,
+    "equityOffered": 10,
+    "timeframe": "12 months",
+    "stage": "Idea",
+    "postedDate": "2026-04-24T09:08:59.853353Z",
+    "views": 0,
+    "likes": 0,
+    "status": "active",
+    "userId": "86bc8bb9-29b9-4a23-bdf3-af892bbe774c",
+    "author": {
+      "name": "Saleem",
+      "university": "",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Demo Student"
+    },
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "idea",
+        "description",
+        "test"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "riskLabel": "High Risk",
+      "startupScore": 41.6,
+      "confidenceScore": 80.5,
+      "fundingRequirement": 500000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 65
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 677605,
+          "profit": -67760
+        },
+        "year2": {
+          "revenue": 1321329,
+          "profit": 198199
+        },
+        "year3": {
+          "revenue": 1965054,
+          "profit": 491264
+        }
+      },
+      "investmentScore": 42,
+      "recommendation": "Hold",
+      "summary": [
+        "Test description Test idea"
+      ]
+    }
+  }
+]

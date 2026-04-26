@@ -1,0 +1,235 @@
+[
+  {
+    "_id": "1c59cfc5-f7ef-40f2-9427-d0b122bde164",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "abc",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "dismissed",
+    "priority": "High",
+    "message": "New Disruptive Fintech",
+    "pitchDetails": {
+      "timeframe": "18mo",
+      "businessModel": "",
+      "competition": "",
+      "uvp": ""
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "Weekdays 4 PM-7 PM"
+    },
+    "createdAt": "2026-04-13T07:16:30.574259Z"
+  },
+  {
+    "_id": "de02ccca-22cb-4f2b-a3d0-88e2bfd00603",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "abc",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "reviewed",
+    "priority": "High",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "",
+      "businessModel": "",
+      "competition": "",
+      "uvp": ""
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "Flexible"
+    },
+    "createdAt": "2026-04-13T08:36:14.072330Z"
+  },
+  {
+    "_id": "bfb4a50a-ea6f-45a9-8e6a-d5a3c6a7542e",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "dismissed",
+    "priority": "High",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "18mo",
+      "businessModel": "by promoting",
+      "competition": "students",
+      "uvp": "competitors"
+    },
+    "communication": {
+      "method": "Phone",
+      "availability": "Weekdays 4 PM-7 PM"
+    },
+    "createdAt": "2026-04-13T13:41:51.881883Z"
+  },
+  {
+    "_id": "24ad7d9f-5eeb-435f-8809-16db6068cb64",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "dismissed",
+    "priority": "High",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "6",
+      "businessModel": "finance",
+      "competition": "sttartup and student",
+      "uvp": "cometition"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "4"
+    },
+    "createdAt": "2026-04-15T08:47:35.196003Z"
+  },
+  {
+    "_id": "c259c2ec-e95a-459c-8fb6-30e2afda6587",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "reviewed",
+    "priority": "High",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "6",
+      "businessModel": "by selling",
+      "competition": "student and startups",
+      "uvp": "competition"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "4"
+    },
+    "createdAt": "2026-04-23T06:32:26.396356Z"
+  },
+  {
+    "_id": "866ab73f-6720-4ffd-bec3-b018e6f1982f",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "reviewed",
+    "priority": "Low",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "6",
+      "businessModel": "fijdiw",
+      "competition": "efwfwefw",
+      "uvp": "fwfwegew"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "4"
+    },
+    "createdAt": "2026-04-23T06:39:36.467684Z"
+  },
+  {
+    "_id": "08f02d6a-03ec-41ee-bc6e-f0346f5506e0",
+    "investorId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "startupId": "dad68cdd-4523-4e4a-9797-3c33fb3d555c",
+    "startupName": "FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "interested",
+    "priority": "Low",
+    "message": "Hi, I'm reaching out regarding my startup \"FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform\". We are looking for investment.",
+    "pitchDetails": {
+      "timeframe": "4",
+      "businessModel": "saafev",
+      "competition": "vsdvbb",
+      "uvp": "gvrerthth"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "5"
+    },
+    "createdAt": "2026-04-23T08:43:14.922230Z"
+  },
+  {
+    "_id": "22ee1609-48c6-4aa2-99e7-685f696f25e3",
+    "investorId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "startupId": "",
+    "startupName": "Demo Startup",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "new",
+    "priority": "Low",
+    "message": "Exec summary here",
+    "pitchDetails": {
+      "timeframe": "6 months",
+      "competition": "X,Y",
+      "businessModel": "Subscription",
+      "uvp": "Fast"
+    },
+    "communication": {
+      "method": "Email",
+      "availability": "Weekdays"
+    },
+    "createdAt": "2026-04-24T09:51:51.364212Z"
+  },
+  {
+    "_id": "e93da0b4-7b17-40d0-85be-f4b0b0d5eeae",
+    "investorId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "new",
+    "priority": "Low",
+    "message": "Hi Shaik Env, I'd like to discuss an investment opportunity.",
+    "pitchDetails": {
+      "timeframe": "6",
+      "businessModel": "asdfbgnm",
+      "competition": "svdzbxfcg",
+      "uvp": "vbxcv b"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "adsfvfg"
+    },
+    "createdAt": "2026-04-24T09:54:09.687070Z"
+  },
+  {
+    "_id": "b2cfde45-7779-4e94-89e0-eb38981414d5",
+    "investorId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "new",
+    "priority": "High",
+    "message": "Hi Shaik Env, I'd like to discuss an investment opportunity.",
+    "fundingGoal": 21856230.0,
+    "pitchDetails": {
+      "timeframe": "6",
+      "businessModel": "zsdfghjk",
+      "competition": "dfghjkl;",
+      "uvp": "dfghjkl;"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "uytrds"
+    },
+    "createdAt": "2026-04-24T10:37:57.239998Z"
+  },
+  {
+    "_id": "ef23274a-e19e-4f08-bd48-ebd65e74b81d",
+    "investorId": "41dc9fb5-792f-4069-ad9d-42053693dc0a",
+    "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "startupName": "AI Finance LTD",
+    "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "status": "new",
+    "priority": "Low",
+    "message": "Hi FinTech User, I'd like to discuss an investment opportunity.",
+    "fundingGoal": 100000.0,
+    "pitchDetails": {
+      "timeframe": "4",
+      "businessModel": "rwefw",
+      "competition": "egeevve",
+      "uvp": "hrebt"
+    },
+    "communication": {
+      "method": "Video",
+      "availability": "4"
+    },
+    "createdAt": "2026-04-25T02:16:31.914063Z"
+  }
+]

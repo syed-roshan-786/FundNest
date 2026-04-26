@@ -1,0 +1,3519 @@
+[
+  {
+    "_id": "1d5c0f9d-f9d0-4b69-ab46-00daa1d983e7",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "autoapply",
+        "jobs",
+        "resumes",
+        "application",
+        "seekers",
+        "apply",
+        "using",
+        "users",
+        "intelligent",
+        "automation"
+      ],
+      "technologyKeywords": [
+        "autoapply",
+        "jobs",
+        "resumes"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 81,
+      "successProbability": {
+        "probability": 98,
+        "confidenceImpact": "85.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "68.8"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323899,
+            "profit": -32390
+          },
+          "year2": {
+            "revenue": 1390790,
+            "profit": 208619
+          },
+          "year3": {
+            "revenue": 3552140,
+            "profit": 1065642
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.74,
+          "CAGR": 231.16,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "jobs",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "resumes",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "seekers",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.26836868254744795
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.2606147631165828
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.24443542145259878
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T01:34:24.902Z"
+  },
+  {
+    "_id": "a13d9b7d-2f9c-4568-ae4f-33d57c8597ee",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”\n\n💡 Problem\n\nJob searching is time-consuming\n\nResume customization is repetitive\n\nMany students miss good opportunities\n\nNo centralized tracking system\n\n✅ Solution\n\nAI-based job matching\n\nAutomatic resume & cover letter generation\n\nSmart application tracking dashboard\n\nTelegram/Email notifications\n\n🎯 Target Users\n\nFinal-year students\n\nFresh graduates\n\nWorking professionals switching jobs\n\nTier-2 / Tier-3 college students\n\n💰 Business Model\n\nFree basic plan (limited applications)\n\nPremium subscription for:\n\nUnlimited applications\n\nAdvanced AI resume optimization\n\nInterview preparation insights\n\n🌟 Competitive Advantage\n\nAI-personalized resume for every job\n\nAutomation + AI combined\n\nBuilt specifically for Indian job market\n\nSimple dashboard UI\n\n🔥 Vision\n\n“To make job applications as easy as ordering food online.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "students",
+        "jobs",
+        "resume",
+        "autoapply",
+        "application",
+        "resumes",
+        "users",
+        "dashboard",
+        "applications",
+        "automation"
+      ],
+      "technologyKeywords": [
+        "dashboard"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 97,
+        "confidenceImpact": "85.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323866,
+            "profit": -32387
+          },
+          "year2": {
+            "revenue": 1390688,
+            "profit": 208603
+          },
+          "year3": {
+            "revenue": 3552095,
+            "profit": 1065629
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.69,
+          "CAGR": 231.18,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "students",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "jobs",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "resume",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.2968794885131607
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.2862282685457451
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.28432265814904023
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T01:34:48.291Z"
+  },
+  {
+    "_id": "823e333c-8200-480c-9f85-1feaef077cd2",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”\n\n💡 Problem\n\nJob searching is time-consuming\n\nResume customization is repetitive\n\nMany students miss good opportunities\n\nNo centralized tracking system\n\n✅ Solution\n\nAI-based job matching\n\nAutomatic resume & cover letter generation\n\nSmart application tracking dashboard\n\nTelegram/Email notifications\n\n🎯 Target Users\n\nFinal-year students\n\nFresh graduates\n\nWorking professionals switching jobs\n\nTier-2 / Tier-3 college students\n\n💰 Business Model\n\nFree basic plan (limited applications)\n\nPremium subscription for:\n\nUnlimited applications\n\nAdvanced AI resume optimization\n\nInterview preparation insights\n\n🌟 Competitive Advantage\n\nAI-personalized resume for every job\n\nAutomation + AI combined\n\nBuilt specifically for Indian job market\n\nSimple dashboard UI\n\n🔥 Vision\n\n“To make job applications as easy as ordering food online.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "students",
+        "jobs",
+        "resume",
+        "autoapply",
+        "application",
+        "resumes",
+        "users",
+        "dashboard",
+        "applications",
+        "automation"
+      ],
+      "technologyKeywords": [
+        "dashboard"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 97,
+        "confidenceImpact": "85.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323866,
+            "profit": -32387
+          },
+          "year2": {
+            "revenue": 1390688,
+            "profit": 208603
+          },
+          "year3": {
+            "revenue": 3552095,
+            "profit": 1065629
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.69,
+          "CAGR": 231.18,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "students",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "jobs",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "resume",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.2968794885131607
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.2862282685457451
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.28432265814904023
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T01:34:51.790Z"
+  },
+  {
+    "_id": "7bf66916-a1a6-4b0d-8da5-b1a04af08816",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”\n\n💡 Problem\n\nJob searching is time-consuming\n\nResume customization is repetitive\n\nMany students miss good opportunities\n\nNo centralized tracking system\n\n✅ Solution\n\nAI-based job matching\n\nAutomatic resume & cover letter generation\n\nSmart application tracking dashboard\n\nTelegram/Email notifications\n\n🎯 Target Users\n\nFinal-year students\n\nFresh graduates\n\nWorking professionals switching jobs\n\nTier-2 / Tier-3 college students\n\n💰 Business Model\n\nFree basic plan (limited applications)\n\nPremium subscription for:\n\nUnlimited applications\n\nAdvanced AI resume optimization\n\nInterview preparation insights\n\n🌟 Competitive Advantage\n\nAI-personalized resume for every job\n\nAutomation + AI combined\n\nBuilt specifically for Indian job market\n\nSimple dashboard UI\n\n🔥 Vision\n\n“To make job applications as easy as ordering food online.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "students",
+        "jobs",
+        "resume",
+        "autoapply",
+        "application",
+        "resumes",
+        "users",
+        "dashboard",
+        "applications",
+        "automation"
+      ],
+      "technologyKeywords": [
+        "dashboard"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 97,
+        "confidenceImpact": "85.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323866,
+            "profit": -32387
+          },
+          "year2": {
+            "revenue": 1390688,
+            "profit": 208603
+          },
+          "year3": {
+            "revenue": 3552095,
+            "profit": 1065629
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.69,
+          "CAGR": 231.18,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "students",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "jobs",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "resume",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.2968794885131607
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.2862282685457451
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.28432265814904023
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T01:35:14.971Z"
+  },
+  {
+    "_id": "56809295-3094-4af7-838a-4d239d4496eb",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T02:40:50.831Z"
+  },
+  {
+    "_id": "d8de3054-b87d-4918-9984-def9766556a7",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T02:47:38.453Z"
+  },
+  {
+    "_id": "cc967642-887a-4e82-8195-8468b923247c",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T02:50:38.463Z"
+  },
+  {
+    "_id": "02d63b12-3eb6-4b97-9faf-26ec49c20431",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T03:00:37.211Z"
+  },
+  {
+    "_id": "d5b3dc22-fa81-414a-b85b-3cb61ead9327",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T03:02:30.491Z"
+  },
+  {
+    "_id": "4104c8b0-e960-4318-85c3-3f4ffa30a883",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T04:31:07.805Z"
+  },
+  {
+    "_id": "438d269b-9a0e-425a-91da-61f1a43e3b53",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities. The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+        "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability."
+      ],
+      "keywords": [
+        "waste",
+        "building",
+        "aipowered",
+        "management",
+        "platform",
+        "optimizes",
+        "recycling",
+        "garbage",
+        "collection",
+        "smart"
+      ],
+      "technologyKeywords": [
+        "aipowered",
+        "platform",
+        "garbage",
+        "smart"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 83,
+      "successProbability": {
+        "probability": 96,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "70.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 198810,
+            "profit": -19881
+          },
+          "year2": {
+            "revenue": 671525,
+            "profit": 100729
+          },
+          "year3": {
+            "revenue": 2418030,
+            "profit": 725409
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 1512.51,
+          "CAGR": 248.75,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 0.75,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "aipowered",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "platform",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are building an AI-powered waste management platform that optimizes recycling and garbage collection in smart cities.",
+            "score": 1
+          },
+          {
+            "text": "The system uses IoT sensors and machine learning to predict waste levels and improve sustainability.",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-04T06:43:35.170Z"
+  },
+  {
+    "_id": "91884e76-41a0-44e9-8ae3-831f43d36d65",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”\n\n💡 Problem\n\nJob searching is time-consuming\n\nResume customization is repetitive\n\nMany students miss good opportunities\n\nNo centralized tracking system\n\n✅ Solution\n\nAI-based job matching\n\nAutomatic resume & cover letter generation\n\nSmart application tracking dashboard\n\nTelegram/Email notifications\n\n🎯 Target Users\n\nFinal-year students\n\nFresh graduates\n\nWorking professionals switching jobs\n\nTier-2 / Tier-3 college students\n\n💰 Business Model\n\nFree basic plan (limited applications)\n\nPremium subscription for:\n\nUnlimited applications\n\nAdvanced AI resume optimization\n\nInterview preparation insights\n\n🌟 Competitive Advantage\n\nAI-personalized resume for every job\n\nAutomation + AI combined\n\nBuilt specifically for Indian job market\n\nSimple dashboard UI\n\n🔥 Vision\n\n“To make job applications as easy as ordering food online.”\n\nIf you want, I can now give:\n\n🎤 5-minute presentation pitch script\n\n📊 PPT slide content\n\n💼 Investor pitch version\n\n🎓 College project viva explanation version\n\nTell me which version you need 🚀",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "students",
+        "jobs",
+        "resume",
+        "autoapply",
+        "application",
+        "resumes",
+        "users",
+        "dashboard",
+        "applications",
+        "version"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "students",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "jobs",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "resume",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.2620256981497395
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.24531688957250852
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.24063501923406833
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-05T05:58:13.655Z"
+  },
+  {
+    "_id": "e07b8836-aadf-42af-ba5a-0fed745131db",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”\n\n💡 Problem\n\nJob searching is time-consuming\n\nResume customization is repetitive\n\nMany students miss good opportunities\n\nNo centralized tracking system\n\n✅ Solution\n\nAI-based job matching\n\nAutomatic resume & cover letter generation\n\nSmart application tracking dashboard\n\nTelegram/Email notifications\n\n🎯 Target Users\n\nFinal-year students\n\nFresh graduates\n\nWorking professionals switching jobs\n\nTier-2 / Tier-3 college students\n\n💰 Business Model\n\nFree basic plan (limited applications)\n\nPremium subscription for:\n\nUnlimited applications\n\nAdvanced AI resume optimization\n\nInterview preparation insights\n\n🌟 Competitive Advantage\n\nAI-personalized resume for every job\n\nAutomation + AI combined\n\nBuilt specifically for Indian job market\n\nSimple dashboard UI\n\n🔥 Vision\n\n“To make job applications as easy as ordering food online.”\n\nIf you want, I can now give:\n\n🎤 5-minute presentation pitch script\n\n📊 PPT slide content\n\n💼 Investor pitch version\n\n🎓 College project viva explanation version\n\nTell me which version you need 🚀",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "students",
+        "jobs",
+        "resume",
+        "autoapply",
+        "application",
+        "resumes",
+        "users",
+        "dashboard",
+        "applications",
+        "version"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "students",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "jobs",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "resume",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "“AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.2620256981497395
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.24531688957250852
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.24063501923406833
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-05T05:58:15.394Z"
+  },
+  {
+    "_id": "5a547e42-67b9-4a0c-a506-176f1fee2761",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress."
+      ],
+      "keywords": [
+        "autoapply",
+        "jobs",
+        "resumes",
+        "application",
+        "seekers",
+        "apply",
+        "using",
+        "users",
+        "intelligent",
+        "automation"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "jobs",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "resumes",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "seekers",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.24666871474791818
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.",
+            "score": 0.23539197941100715
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.22180034239102397
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-05T08:29:57.384Z"
+  },
+  {
+    "_id": "4c4d3bf3-8799-49fc-88cf-14e0dede92aa",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "autoapply",
+        "jobs",
+        "resumes",
+        "application",
+        "seekers",
+        "apply",
+        "using",
+        "users",
+        "intelligent",
+        "automation"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "jobs",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "resumes",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "seekers",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.24666871474791818
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.23539197941100715
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.22180034239102397
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-07T03:19:17.368Z"
+  },
+  {
+    "_id": "2b64b796-17b7-4fb7-be69-ed9168b3fd5d",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress.”"
+      ],
+      "keywords": [
+        "autoapply",
+        "jobs",
+        "resumes",
+        "application",
+        "seekers",
+        "apply",
+        "using",
+        "users",
+        "intelligent",
+        "automation"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "jobs",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "resumes",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "seekers",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.24666871474791818
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress.”",
+            "score": 0.23539197941100715
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.22180034239102397
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-07T06:39:33.553Z"
+  },
+  {
+    "_id": "8cc1bc3d-4e01-4da0-9a07-2dd217d92c6a",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "\"A pitch deck is more than just a presentation—it’s your story in visual form. It’s the key tool you use to communicate your vision to potential investors, laying out the problem you’re solving, the opportunity you’re targeting, and how your solution fits into that landscape.\"\n\nMany companies that exist today—even big-name startups—once had to create a pitch deck at the beginning of their journey. Thanks to the internet, we can access and study all those successful pitch decks for inspiration.\n\nBelow, I’ve reviewed 18 of the best pitch decks to learn from. I’ll put presentations from leading brands like Airbnb, Uber, Tinder, Dropbox, Snapchat, YouTube and Facebook under the microscope and extract key lessons about design, content and structure.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "Many companies that exist today—even big-name startups—once had to create a pitch deck at the beginning of their journey.",
+        "Thanks to the internet, we can access and study all those successful pitch decks for inspiration.",
+        "Below, I’ve reviewed 18 of the best pitch decks to learn from."
+      ],
+      "keywords": [
+        "pitch",
+        "deck",
+        "youre",
+        "decks",
+        "just",
+        "presentationits",
+        "story",
+        "visual",
+        "form",
+        "tool"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "pitch",
+            "weight": 1.2274112777602189
+          },
+          {
+            "term": "deck",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "youre",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "decks",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "just",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Below, I’ve reviewed 18 of the best pitch decks to learn from.",
+            "score": 0.2329686922005424
+          },
+          {
+            "text": "Thanks to the internet, we can access and study all those successful pitch decks for inspiration.",
+            "score": 0.22401309236020395
+          },
+          {
+            "text": "Many companies that exist today—even big-name startups—once had to create a pitch deck at the beginning of their journey.",
+            "score": 0.22033032538296218
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-07T06:41:57.119Z"
+  },
+  {
+    "_id": "88c55a36-6261-4e64-85d4-bc4fbf0fa01d",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": ": Using storytelling to explain a problem can make it relatable and easier to understand. A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.\n\nAnother lesson to be learned here is to use your product’s functionality to explain the solution. Tinder does a great job of showing instead of telling with step-by-step screenshots of how users will navigate through the app to fulfill their needs.\n\nCustomize this business pitch deck template below designed especially for apps and tech businesses, and apply your own storytelling principles:",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        ": Using storytelling to explain a problem can make it relatable and easier to understand.",
+        "A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.",
+        "Another lesson to be learned here is to use your product’s functionality to explain the solution."
+      ],
+      "keywords": [
+        "storytelling",
+        "explain",
+        "pitch",
+        "deck",
+        "solution",
+        "using",
+        "problem",
+        "relatable",
+        "easier",
+        "understand"
+      ],
+      "technologyKeywords": [
+        "explain"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "storytelling",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "explain",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "pitch",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "deck",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "solution",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Another lesson to be learned here is to use your product’s functionality to explain the solution.",
+            "score": 0.1894203687636569
+          },
+          {
+            "text": ": Using storytelling to explain a problem can make it relatable and easier to understand.",
+            "score": 0.18566715197614378
+          },
+          {
+            "text": "A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.",
+            "score": 0.18510846466215766
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-07T06:42:29.664Z"
+  },
+  {
+    "_id": "4ad48ab4-0716-4897-a130-0c9f23ce90de",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": ": Using storytelling to explain a problem can make it relatable and easier to understand. A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.\n\nAnother lesson to be learned here is to use your product’s functionality to explain the solution. Tinder does a great job of showing instead of telling with step-by-step screenshots of how users will navigate through the app to fulfill their needs.\n\nCustomize this business pitch deck template below designed especially for apps and tech businesses, and apply your own storytelling principles:",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        ": Using storytelling to explain a problem can make it relatable and easier to understand.",
+        "A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.",
+        "Another lesson to be learned here is to use your product’s functionality to explain the solution."
+      ],
+      "keywords": [
+        "storytelling",
+        "explain",
+        "pitch",
+        "deck",
+        "solution",
+        "using",
+        "problem",
+        "relatable",
+        "easier",
+        "understand"
+      ],
+      "technologyKeywords": [
+        "explain"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "75.0",
+        "riskImpact": "60.0",
+        "interactionBoost": "52.5"
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 323668,
+            "profit": -32367
+          },
+          "year2": {
+            "revenue": 1390085,
+            "profit": 208513
+          },
+          "year3": {
+            "revenue": 3551831,
+            "profit": 1065549
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 2383.39,
+          "CAGR": 231.27,
+          "domainMultiplier": 1.25,
+          "riskMultiplier": 1,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "storytelling",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "explain",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "pitch",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "deck",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "solution",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Another lesson to be learned here is to use your product’s functionality to explain the solution.",
+            "score": 0.1894203687636569
+          },
+          {
+            "text": ": Using storytelling to explain a problem can make it relatable and easier to understand.",
+            "score": 0.18566715197614378
+          },
+          {
+            "text": "A good pitch deck puts investors in the customers’ shoes, which naturally makes them more intrigued to learn about the solution.",
+            "score": 0.18510846466215766
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-07T06:42:33.819Z"
+  },
+  {
+    "_id": "41e44098-cb66-424f-af76-aca3af2c82ca",
+    "userId": "sai-user-id",
+    "content": "Environmental startup building solar powered composters.",
+    "type": "startup",
+    "analysis": {
+      "domain": "Environment",
+      "sentiment": 0.8,
+      "score": 0.75,
+      "keywords": [
+        "solar",
+        "compost",
+        "environment"
+      ]
+    },
+    "createdAt": "2026-03-12T20:06:34.215Z"
+  },
+  {
+    "_id": "515539c6-5523-4e56-8e22-ca3994b548a2",
+    "userId": "sai-user-id",
+    "content": "Environmental startup building solar powered composters.",
+    "type": "startup",
+    "analysis": {
+      "domain": "Environment",
+      "sentiment": 0.8,
+      "score": 0.75,
+      "keywords": [
+        "solar",
+        "compost",
+        "environment"
+      ]
+    },
+    "createdAt": "2026-03-12T20:14:17.786Z"
+  },
+  {
+    "_id": "2bea1f02-2d4e-4f92-be47-ea0863ebab4f",
+    "userId": "sai-user-id",
+    "content": "Environmental startup building solar powered composters.",
+    "type": "startup",
+    "analysis": {
+      "domain": "Environment",
+      "sentiment": 0.8,
+      "score": 0.75,
+      "keywords": [
+        "solar",
+        "compost",
+        "environment"
+      ]
+    },
+    "createdAt": "2026-03-12T20:15:30.504Z"
+  },
+  {
+    "_id": "a950b012-54ce-4534-800c-865fa6b0715a",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.\n\nToday, job seekers spend hours searching, filtering, customizing resumes, and filling repetitive forms. AutoApply AI solves this problem by automating the entire process.\n\nUsers enter their skills, preferred locations, and experience level. Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.\n\nInstead of applying to 5 jobs per day manually, users can apply to 50+ high-matching jobs with optimized resumes in minutes.\n\nAutoApply AI increases interview chances, saves time, and reduces job search stress",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+        "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+        "AutoApply AI increases interview chances, saves time, and reduces job search stress"
+      ],
+      "keywords": [
+        "autoapply",
+        "jobs",
+        "resumes",
+        "application",
+        "seekers",
+        "apply",
+        "using",
+        "users",
+        "intelligent",
+        "automation"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 181683,
+            "profit": -18168
+          },
+          "year2": {
+            "revenue": 272525,
+            "profit": 40879
+          },
+          "year3": {
+            "revenue": 545050,
+            "profit": 136263
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 236.11,
+          "CAGR": 73.21,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "autoapply",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "jobs",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "resumes",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "application",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "seekers",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "AutoApply AI is an intelligent job application automation platform designed to help students and job seekers apply to relevant jobs faster and smarter using AI.",
+            "score": 0.24666871474791818
+          },
+          {
+            "text": "AutoApply AI increases interview chances, saves time, and reduces job search stress",
+            "score": 0.23539197941100715
+          },
+          {
+            "text": "Our AI system scans job portals, matches opportunities using skill-based scoring, generates personalized resumes and cover letters, and tracks application status — all from one dashboard.",
+            "score": 0.22180034239102397
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T20:25:14.302Z"
+  },
+  {
+    "_id": "76a4df2d-1db7-46c3-a8a9-47c4826e0f2a",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "MediScan AI is a healthcare startup developing AI-powered diagnostic tools for early disease detection. Our deep learning models analyze medical images such as X-rays and CT scans to detect abnormalities with high accuracy.\n\nHospitals often face delays in diagnosis due to a shortage of specialists. MediScan AI helps doctors by providing automated preliminary reports in seconds.\n\nWe are seeking $300,000 in funding to expand our AI research team, integrate with hospital systems, and deploy our platform to clinics worldwide.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "Hospitals often face delays in diagnosis due to a shortage of specialists.",
+        "MediScan AI helps doctors by providing automated preliminary reports in seconds.",
+        "We are seeking $300,000 in funding to expand our AI research team, integrate with hospital systems, and deploy our platform to clinics worldwide."
+      ],
+      "keywords": [
+        "mediscan",
+        "300000",
+        "healthcare",
+        "startup",
+        "developing",
+        "aipowered",
+        "diagnostic",
+        "tools",
+        "early",
+        "disease"
+      ],
+      "technologyKeywords": [
+        "aipowered"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.7,
+        "probability": 97,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": 184660,
+            "profit": -18466
+          },
+          "year2": {
+            "revenue": 276990,
+            "profit": 41549
+          },
+          "year3": {
+            "revenue": 553980,
+            "profit": 138495
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": 241.62,
+          "CAGR": 73.21,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "mediscan",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "300000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "healthcare",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "startup",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "developing",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are seeking $300,000 in funding to expand our AI research team, integrate with hospital systems, and deploy our platform to clinics worldwide.",
+            "score": 0.18441019001896064
+          },
+          {
+            "text": "MediScan AI helps doctors by providing automated preliminary reports in seconds.",
+            "score": 0.1798060003642137
+          },
+          {
+            "text": "Hospitals often face delays in diagnosis due to a shortage of specialists.",
+            "score": 0.17722961442620064
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T20:28:22.926Z"
+  },
+  {
+    "_id": "012b1b47-b523-48f8-a55a-cd3cb5a94727",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "NeuroVision AI is developing an advanced artificial intelligence platform that analyzes medical imaging data such as MRI and CT scans to detect early-stage diseases with high accuracy. Hospitals often experience delays in diagnosis due to a shortage of specialists, and our AI-powered diagnostic assistant helps doctors make faster decisions.\n\nOur platform integrates with hospital systems and continuously learns from new medical data. We are targeting healthcare providers across North America and Europe.\n\nWe are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostics platform in hospitals worldwide.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "NeuroVision AI is developing an advanced artificial intelligence platform that analyzes medical imaging data such as MRI and CT scans to detect early-stage diseases with high accuracy.",
+        "Our platform integrates with hospital systems and continuously learns from new medical data.",
+        "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostics platform in hospitals worldwide."
+      ],
+      "keywords": [
+        "platform",
+        "medical",
+        "data",
+        "hospitals",
+        "10000000",
+        "neurovision",
+        "developing",
+        "advanced",
+        "artificial",
+        "intelligence"
+      ],
+      "technologyKeywords": [
+        "platform",
+        "data"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 76,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.8,
+        "probability": 98,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -10844,
+            "profit": 1084
+          },
+          "year2": {
+            "revenue": -19438,
+            "profit": -2916
+          },
+          "year3": {
+            "revenue": -42568,
+            "profit": -10642
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.03,
+          "CAGR": 98.13,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "platform",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "medical",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "data",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "hospitals",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000000",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostics platform in hospitals worldwide.",
+            "score": 0.2120490446673755
+          },
+          {
+            "text": "NeuroVision AI is developing an advanced artificial intelligence platform that analyzes medical imaging data such as MRI and CT scans to detect early-stage diseases with high accuracy.",
+            "score": 0.20343978157241108
+          },
+          {
+            "text": "Our platform integrates with hospital systems and continuously learns from new medical data.",
+            "score": 0.1968184428181271
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:07:03.498Z"
+  },
+  {
+    "_id": "ae567896-dd00-4217-92e8-2bf42a096b93",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "MediTrack is a healthcare technology startup building a mobile platform that helps patients manage chronic illnesses such as diabetes and heart disease. The application tracks medication schedules, monitors health data, and connects patients with healthcare providers.\n\nThe global digital health market is growing rapidly and millions of patients struggle with medication adherence.\n\nWe are seeking $500,000 in funding to expand our development team and launch our platform in regional hospitals.",
+    "type": "text",
+    "analysis": {
+      "domain": "Healthcare",
+      "summary": [
+        "MediTrack is a healthcare technology startup building a mobile platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+        "The application tracks medication schedules, monitors health data, and connects patients with healthcare providers.",
+        "The global digital health market is growing rapidly and millions of patients struggle with medication adherence."
+      ],
+      "keywords": [
+        "patients",
+        "healthcare",
+        "platform",
+        "medication",
+        "health",
+        "500000",
+        "meditrack",
+        "technology",
+        "startup",
+        "building"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11251,
+            "profit": 1125
+          },
+          "year2": {
+            "revenue": -19999,
+            "profit": -3000
+          },
+          "year3": {
+            "revenue": -43397,
+            "profit": -10849
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.61,
+          "CAGR": 96.4,
+          "TAM": 3500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "patients",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "healthcare",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "platform",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "medication",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "health",
+            "weight": 0.6137056388801094
+          }
+        ],
+        "textRank": [
+          {
+            "text": "The application tracks medication schedules, monitors health data, and connects patients with healthcare providers.",
+            "score": 0.2157223378957283
+          },
+          {
+            "text": "The global digital health market is growing rapidly and millions of patients struggle with medication adherence.",
+            "score": 0.21473299465531537
+          },
+          {
+            "text": "MediTrack is a healthcare technology startup building a mobile platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+            "score": 0.19136428649517462
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:07:33.255Z"
+  },
+  {
+    "_id": "05ad922e-9318-494e-bcbe-f46e216c4d15",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "FreshBrew Coffee is a small coffee shop startup located in a busy university district. The business focuses on selling high-quality coffee, snacks, and providing a comfortable workspace for students and freelancers.\n\nThe shop will offer specialty beverages and locally sourced products.\n\nWe are seeking $10,000 in funding to purchase equipment, rent a location, and hire staff.",
+    "type": "text",
+    "analysis": {
+      "domain": "ECommerce",
+      "summary": [
+        "FreshBrew Coffee is a small coffee shop startup located in a busy university district.",
+        "The business focuses on selling high-quality coffee, snacks, and providing a comfortable workspace for students and freelancers.",
+        "We are seeking $10,000 in funding to purchase equipment, rent a location, and hire staff."
+      ],
+      "keywords": [
+        "coffee",
+        "shop",
+        "10000",
+        "freshbrew",
+        "small",
+        "startup",
+        "located",
+        "busy",
+        "university",
+        "district"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11189,
+            "profit": 1119
+          },
+          "year2": {
+            "revenue": -19721,
+            "profit": -2958
+          },
+          "year3": {
+            "revenue": -42400,
+            "profit": -10600
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.11,
+          "CAGR": 94.66,
+          "TAM": 2500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "coffee",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "shop",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "freshbrew",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "small",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "The business focuses on selling high-quality coffee, snacks, and providing a comfortable workspace for students and freelancers.",
+            "score": 0.18251260514256432
+          },
+          {
+            "text": "FreshBrew Coffee is a small coffee shop startup located in a busy university district.",
+            "score": 0.17901584784352745
+          },
+          {
+            "text": "We are seeking $10,000 in funding to purchase equipment, rent a location, and hire staff.",
+            "score": 0.17724215461600057
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:08:02.928Z"
+  },
+  {
+    "_id": "b5a5bee1-dc33-41e4-a9ef-99e1a11ad59a",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "I have an idea for an app but I am not sure exactly what it will do yet. It might be a social media platform or maybe something related to entertainment. The business model is still unclear.\n\nI just need money to experiment and see what works.\n\nI am looking for $50,000 to build something and see if people like it.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "I have an idea for an app but I am not sure exactly what it will do yet.",
+        "I just need money to experiment and see what works.",
+        "I am looking for $50,000 to build something and see if people like it."
+      ],
+      "keywords": [
+        "something",
+        "50000",
+        "idea",
+        "sure",
+        "exactly",
+        "will",
+        "social",
+        "media",
+        "platform",
+        "maybe"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.7,
+        "probability": 97,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11017,
+            "profit": 1102
+          },
+          "year2": {
+            "revenue": -19582,
+            "profit": -2937
+          },
+          "year3": {
+            "revenue": -42493,
+            "profit": -10623
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.08,
+          "CAGR": 96.39,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "something",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "50000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "idea",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "sure",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "exactly",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "I am looking for $50,000 to build something and see if people like it.",
+            "score": 0.2187569373089126
+          },
+          {
+            "text": "I just need money to experiment and see what works.",
+            "score": 0.20568208605172913
+          },
+          {
+            "text": "I have an idea for an app but I am not sure exactly what it will do yet.",
+            "score": 0.19211703641354333
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:08:35.002Z"
+  },
+  {
+    "_id": "c16fe44e-470c-4aeb-9d9c-e052a44da5b4",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.\n\nHospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.\n\nWe are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+        "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+        "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe."
+      ],
+      "keywords": [
+        "hospitals",
+        "diagnostic",
+        "10000000",
+        "neurovision",
+        "building",
+        "advanced",
+        "artificial",
+        "intelligence",
+        "platform",
+        "analyzes"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.7,
+        "probability": 97,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11017,
+            "profit": 1102
+          },
+          "year2": {
+            "revenue": -19582,
+            "profit": -2937
+          },
+          "year3": {
+            "revenue": -42493,
+            "profit": -10623
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.08,
+          "CAGR": 96.39,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "hospitals",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "diagnostic",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "neurovision",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+            "score": 0.18080084652114953
+          },
+          {
+            "text": "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+            "score": 0.17944878340905532
+          },
+          {
+            "text": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+            "score": 0.17199036331319298
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:19:33.227Z"
+  },
+  {
+    "_id": "1daace7f-92dc-45e4-aa09-a4eb8ad39ae7",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.\n\nHospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.\n\nWe are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+        "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+        "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe."
+      ],
+      "keywords": [
+        "hospitals",
+        "diagnostic",
+        "10000000",
+        "neurovision",
+        "building",
+        "advanced",
+        "artificial",
+        "intelligence",
+        "platform",
+        "analyzes"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.7,
+        "probability": 97,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11017,
+            "profit": 1102
+          },
+          "year2": {
+            "revenue": -19582,
+            "profit": -2937
+          },
+          "year3": {
+            "revenue": -42493,
+            "profit": -10623
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.08,
+          "CAGR": 96.39,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "hospitals",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "diagnostic",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "neurovision",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+            "score": 0.18080084652114953
+          },
+          {
+            "text": "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+            "score": 0.17944878340905532
+          },
+          {
+            "text": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+            "score": 0.17199036331319298
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:21:37.836Z"
+  },
+  {
+    "_id": "441644a3-dd36-47ef-bf0b-4b36c733e126",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.\n\nThe application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.\n\nWe are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+    "type": "text",
+    "analysis": {
+      "domain": "Healthcare",
+      "summary": [
+        "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+        "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+        "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India."
+      ],
+      "keywords": [
+        "platform",
+        "healthcare",
+        "patients",
+        "5000000",
+        "meditrack",
+        "digital",
+        "helps",
+        "manage",
+        "chronic",
+        "illnesses"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11251,
+            "profit": 1125
+          },
+          "year2": {
+            "revenue": -19999,
+            "profit": -3000
+          },
+          "year3": {
+            "revenue": -43397,
+            "profit": -10849
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.61,
+          "CAGR": 96.4,
+          "TAM": 3500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "platform",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "healthcare",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "patients",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "5000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "meditrack",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+            "score": 0.16678981577708388
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:22:04.710Z"
+  },
+  {
+    "_id": "d130fbd5-7aa4-4afc-ae26-eb3f28afc463",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "FreshBake is a small bakery startup located in a busy residential area.\n\nWe plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.\n\nWe are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space.",
+    "type": "text",
+    "analysis": {
+      "domain": "ECommerce",
+      "summary": [
+        "FreshBake is a small bakery startup located in a busy residential area.",
+        "We plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.",
+        "We are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space."
+      ],
+      "keywords": [
+        "small",
+        "5000",
+        "freshbake",
+        "bakery",
+        "startup",
+        "located",
+        "busy",
+        "residential",
+        "area",
+        "plan"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11189,
+            "profit": 1119
+          },
+          "year2": {
+            "revenue": -19721,
+            "profit": -2958
+          },
+          "year3": {
+            "revenue": -42400,
+            "profit": -10600
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.11,
+          "CAGR": 94.66,
+          "TAM": 2500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "small",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "5000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "freshbake",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "bakery",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "startup",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space.",
+            "score": 0.1823706841012323
+          },
+          {
+            "text": "FreshBake is a small bakery startup located in a busy residential area.",
+            "score": 0.16860181159126655
+          },
+          {
+            "text": "We plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.",
+            "score": 0.16660876034934513
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:22:28.341Z"
+  },
+  {
+    "_id": "01cc9f0f-e9a6-4ee4-a48c-254d44a4dd67",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.\n\nHospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.\n\nWe are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+        "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+        "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe."
+      ],
+      "keywords": [
+        "hospitals",
+        "diagnostic",
+        "10000000",
+        "neurovision",
+        "building",
+        "advanced",
+        "artificial",
+        "intelligence",
+        "platform",
+        "analyzes"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.7,
+        "probability": 97,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11017,
+            "profit": 1102
+          },
+          "year2": {
+            "revenue": -19582,
+            "profit": -2937
+          },
+          "year3": {
+            "revenue": -42493,
+            "profit": -10623
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.08,
+          "CAGR": 96.39,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "hospitals",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "diagnostic",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "neurovision",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+            "score": 0.18080084652114953
+          },
+          {
+            "text": "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+            "score": 0.17944878340905532
+          },
+          {
+            "text": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+            "score": 0.17199036331319298
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:34:16.467Z"
+  },
+  {
+    "_id": "cc8600e0-1f3a-448b-b7c1-04e4027c1475",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.\n\nThe application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.\n\nWe are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+    "type": "text",
+    "analysis": {
+      "domain": "Healthcare",
+      "summary": [
+        "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+        "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+        "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India."
+      ],
+      "keywords": [
+        "platform",
+        "healthcare",
+        "patients",
+        "5000000",
+        "meditrack",
+        "digital",
+        "helps",
+        "manage",
+        "chronic",
+        "illnesses"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 9.6,
+        "probability": 96,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "revenue": -11251,
+            "profit": 1125
+          },
+          "year2": {
+            "revenue": -19999,
+            "profit": -3000
+          },
+          "year3": {
+            "revenue": -43397,
+            "profit": -10849
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": -125.61,
+          "CAGR": 96.4,
+          "TAM": 3500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "platform",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "healthcare",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "patients",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "5000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "meditrack",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+            "score": 0.16678981577708388
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:37:00.237Z"
+  },
+  {
+    "_id": "757e930c-65ce-46e5-ad48-ad58aad6a736",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.\n\nHospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.\n\nWe are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+    "type": "text",
+    "analysis": {
+      "domain": "Technology",
+      "summary": [
+        "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+        "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+        "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe."
+      ],
+      "keywords": [
+        "hospitals",
+        "diagnostic",
+        "10000000",
+        "neurovision",
+        "building",
+        "advanced",
+        "artificial",
+        "intelligence",
+        "platform",
+        "analyzes"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 10,
+        "probability": 100,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "profit": null
+          },
+          "year2": {
+            "profit": null
+          },
+          "year3": {
+            "profit": null
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": null,
+          "CAGR": null,
+          "TAM": 4000000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "hospitals",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "diagnostic",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "10000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "neurovision",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "building",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "Hospitals face delays due to a shortage of specialists, and our AI diagnostic assistant helps doctors identify abnormalities quickly.",
+            "score": 0.18080084652114953
+          },
+          {
+            "text": "We are seeking $10,000,000 in funding to expand our engineering team, obtain regulatory approvals, and deploy our AI diagnostic system in hospitals across North America and Europe.",
+            "score": 0.17944878340905532
+          },
+          {
+            "text": "NeuroVision AI is building an advanced artificial intelligence platform that analyzes MRI and CT scans to detect diseases earlier than traditional diagnosis methods.",
+            "score": 0.17199036331319298
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:46:13.888Z"
+  },
+  {
+    "_id": "8b748c81-cf7d-4979-89ef-84ee318e2291",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.\n\nThe application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.\n\nWe are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+    "type": "text",
+    "analysis": {
+      "domain": "Healthcare",
+      "summary": [
+        "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+        "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+        "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India."
+      ],
+      "keywords": [
+        "platform",
+        "healthcare",
+        "patients",
+        "5000000",
+        "meditrack",
+        "digital",
+        "helps",
+        "manage",
+        "chronic",
+        "illnesses"
+      ],
+      "technologyKeywords": [
+        "platform"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 73,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 10,
+        "probability": 100,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "profit": null
+          },
+          "year2": {
+            "profit": null
+          },
+          "year3": {
+            "profit": null
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": null,
+          "CAGR": null,
+          "TAM": 3500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "platform",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "healthcare",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "patients",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "5000000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "meditrack",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "MediTrack is a digital healthcare platform that helps patients manage chronic illnesses such as diabetes and heart disease.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "The application tracks medication schedules, collects health data, and connects patients with healthcare providers through a mobile platform.",
+            "score": 0.1827126393841926
+          },
+          {
+            "text": "We are seeking ₹50,00,000 in funding to expand our development team and launch the platform in regional hospitals across India.",
+            "score": 0.16678981577708388
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:46:54.534Z"
+  },
+  {
+    "_id": "5ea08410-30b4-4214-9aeb-82eeb8499b54",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "content": "FreshBake is a small bakery startup located in a busy residential area.\n\nWe plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.\n\nWe are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space.",
+    "type": "text",
+    "analysis": {
+      "domain": "ECommerce",
+      "summary": [
+        "FreshBake is a small bakery startup located in a busy residential area.",
+        "We plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.",
+        "We are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space."
+      ],
+      "keywords": [
+        "small",
+        "5000",
+        "freshbake",
+        "bakery",
+        "startup",
+        "located",
+        "busy",
+        "residential",
+        "area",
+        "plan"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "confidenceScore": 85,
+      "startupScore": 70,
+      "successProbability": {
+        "confidenceImpact": 85,
+        "interactionBoost": 10,
+        "probability": 100,
+        "riskImpact": 40
+      },
+      "financialProjections": {
+        "projections": {
+          "year1": {
+            "profit": null
+          },
+          "year2": {
+            "profit": null
+          },
+          "year3": {
+            "profit": null
+          }
+        },
+        "analytics": {
+          "breakEvenYear": 2,
+          "roi": null,
+          "CAGR": null,
+          "TAM": 2500000
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "small",
+            "weight": 0.6137056388801094
+          },
+          {
+            "term": "5000",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "freshbake",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "bakery",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "startup",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "We are seeking ₹5,000 in funding to purchase baking equipment and rent a small shop space.",
+            "score": 0.1823706841012323
+          },
+          {
+            "text": "FreshBake is a small bakery startup located in a busy residential area.",
+            "score": 0.16860181159126655
+          },
+          {
+            "text": "We plan to sell freshly baked bread, cakes, and pastries using locally sourced ingredients.",
+            "score": 0.16660876034934513
+          }
+        ]
+      }
+    },
+    "createdAt": "2026-03-12T21:47:18.457Z"
+  }
+]

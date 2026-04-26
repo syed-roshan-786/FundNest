@@ -1,0 +1,100 @@
+[
+  {
+    "_id": "ec2293e3-02be-4646-8822-4bd7af236bda",
+    "id": "e3a0cf8a-8708-448c-99bd-91cb81910824",
+    "userId": "60784d3b-d22b-400b-a6bb-e2b6c1fc93a7",
+    "student": {
+      "name": "sai",
+      "email": "sai@test.com",
+      "avatar": "https://ui-avatars.com/api/?name=sai&background=random",
+      "university": "Not specified",
+      "major": "Not specified",
+      "year": "Not specified"
+    },
+    "idea": {
+      "title": "AutoApply AI – Smart Job Application Automation System",
+      "description": "automation on travels brochure",
+      "category": "Technology",
+      "fundingNeeded": 50000,
+      "timeframe": "6 months",
+      "stage": "Prototype"
+    },
+    "status": "new",
+    "priority": "medium",
+    "communicationPrefs": {
+      "video": false,
+      "messaging": false,
+      "phone": false,
+      "email": true
+    },
+    "availability": "",
+    "responseTime": "< 24 hours",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "summary": [
+        "Student request submitted",
+        "Awaiting AI analysis",
+        "Pending investor review"
+      ],
+      "keywords": [
+        "student",
+        "startup",
+        "innovation"
+      ],
+      "riskLevel": "Medium",
+      "startupScore": 70
+    },
+    "submittedDate": "2026-03-04T06:48:25.615Z",
+    "createdAt": "2026-03-04T06:48:25.615Z",
+    "updatedAt": "2026-03-04T06:48:25.615Z"
+  },
+  {
+    "_id": "c1f483e6-5ab9-436f-8cc4-b5181a4d2577",
+    "id": "033316fc-4b28-4d39-941b-230f299ae99e",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "student": {
+      "name": "saleem",
+      "email": "saleem@test.com",
+      "avatar": "https://ui-avatars.com/api/?name=saleem&background=random",
+      "university": "Not specified",
+      "major": "Not specified",
+      "year": "Not specified"
+    },
+    "idea": {
+      "title": "Smart Rainwater Harvesting & Reuse System",
+      "description": "tje environmental technology of smart is implemented",
+      "category": "Environmental",
+      "fundingNeeded": 500000,
+      "timeframe": "6 months",
+      "stage": "Prototype"
+    },
+    "status": "new",
+    "priority": "medium",
+    "communicationPrefs": {
+      "video": false,
+      "messaging": false,
+      "phone": false,
+      "email": true
+    },
+    "availability": "",
+    "responseTime": "< 24 hours",
+    "aiAnalysis": {
+      "domain": "Environmental",
+      "summary": [
+        "Student request submitted",
+        "Awaiting AI analysis",
+        "Pending investor review"
+      ],
+      "keywords": [
+        "student",
+        "startup",
+        "innovation"
+      ],
+      "riskLevel": "Medium",
+      "startupScore": 70
+    },
+    "submittedDate": "2026-03-14T22:13:26.799Z",
+    "createdAt": "2026-03-14T22:13:26.799Z",
+    "updatedAt": "2026-03-14T22:13:26.799Z"
+  }
+]

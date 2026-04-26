@@ -1,0 +1,137 @@
+[
+  {
+    "_id": "bbaa9850-89b5-444e-af80-7508b1b90a49",
+    "userId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "preferences": {
+      "industries": [
+        "Environmental",
+        "Technology"
+      ],
+      "bio": "Environmental and Waste Management expert. Focused on sustainable tech.",
+      "minFunding": 50000,
+      "maxFunding": 500000,
+      "riskTolerance": "Low"
+    },
+    "portfolio": [
+      {
+        "startupName": "EcoClean",
+        "industry": "Environmental",
+        "investedAmount": 150000,
+        "returnOnInvestment": 15,
+        "riskCategory": "Low"
+      },
+      {
+        "startupName": "SolarFlow",
+        "industry": "Energy",
+        "investedAmount": 250000,
+        "returnOnInvestment": 8,
+        "riskCategory": "Medium"
+      }
+    ],
+    "createdAt": "2026-03-04T01:01:44.426Z",
+    "updatedAt": "2026-03-04T01:01:44.651Z",
+    "interactions": [
+      {
+        "targetId": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+        "targetType": "Startup",
+        "action": "interested",
+        "date": "2026-03-04T01:01:44.649Z"
+      }
+    ]
+  },
+  {
+    "_id": "f06bf574-4d90-4e81-b6e3-37cc2b612681",
+    "userId": "41dc9fb5-792f-4069-ad9d-42053693dc0a",
+    "preferences": {
+      "industries": [
+        "FinTech",
+        "Healthcare"
+      ],
+      "bio": "Veteran in Finance and Healthcare investments. Looking for high-growth startups.",
+      "minFunding": 100000,
+      "maxFunding": 1000000,
+      "riskTolerance": "High"
+    },
+    "portfolio": [
+      {
+        "startupName": "PayFast",
+        "industry": "FinTech",
+        "investedAmount": 500000,
+        "returnOnInvestment": 45,
+        "riskCategory": "High"
+      },
+      {
+        "startupName": "HealthAI",
+        "industry": "Healthcare",
+        "investedAmount": 300000,
+        "returnOnInvestment": 22,
+        "riskCategory": "Medium"
+      }
+    ],
+    "createdAt": "2026-03-04T01:01:44.447Z",
+    "updatedAt": "2026-03-04T01:01:44.447Z"
+  },
+  {
+    "_id": "shaik-test-profile-id",
+    "userId": "shaik-test-id",
+    "preferences": {
+      "industries": [
+        "Technology",
+        "Finance"
+      ],
+      "bio": "Active investor in early-stage tech and finance ventures.",
+      "minFunding": 25000,
+      "maxFunding": 200000,
+      "riskTolerance": "Medium"
+    },
+    "portfolio": [
+      {
+        "startupName": "TechVibe",
+        "industry": "Technology",
+        "investedAmount": 75000,
+        "returnOnInvestment": 18,
+        "riskCategory": "Medium"
+      },
+      {
+        "startupName": "FinX",
+        "industry": "Finance",
+        "investedAmount": 50000,
+        "returnOnInvestment": 12,
+        "riskCategory": "Low"
+      }
+    ],
+    "createdAt": "2026-03-04T07:30:00.000Z",
+    "updatedAt": "2026-03-04T07:30:00.000Z"
+  },
+  {
+    "_id": "5776351e-70bb-4ba1-81e4-6d960310fe32",
+    "userId": "1772441795037",
+    "preferences": {
+      "industries": [
+        "Technology",
+        "Environmental"
+      ],
+      "minFunding": 0,
+      "maxFunding": 0,
+      "riskTolerance": "Medium"
+    },
+    "portfolio": [
+      {
+        "startupName": "Cryto",
+        "industry": "Cryto",
+        "investedAmount": 100000,
+        "returnOnInvestment": 11,
+        "riskCategory": "Medium"
+      },
+      {
+        "startupName": "Techno",
+        "industry": "Technology",
+        "investedAmount": 200000,
+        "returnOnInvestment": 20,
+        "riskCategory": "High"
+      }
+    ],
+    "createdAt": "2026-03-04T01:36:51.777Z",
+    "updatedAt": "2026-03-04T02:07:12.570Z"
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "_id": "0a4eae9b-294b-4c5d-ab41-f19d9858e5d7",
+    "participants": [
+      "1772441795037",
+      "a8bddff8-4368-49fe-a675-e53872f34873"
+    ],
+    "scheduledAt": "2026-03-12T04:30:00.000Z",
+    "topic": "Mentorship session - AutoApply AI \u00e2\u20ac\u201c Smart Job Application Automation System",
+    "createdBy": "1772441795037",
+    "roomId": "y6t6u",
+    "status": "scheduled",
+    "createdAt": "2026-03-04T02:09:53.849Z"
+  },
+  {
+    "_id": "112b0ecc-0fa3-4c2f-a847-fed14c7071bd",
+    "participants": [
+      "1772441795037",
+      "60784d3b-d22b-400b-a6bb-e2b6c1fc93a7"
+    ],
+    "scheduledAt": "2026-03-15T04:30:00.000Z",
+    "topic": "Mentorship session - AutoApply AI \u00e2\u20ac\u201c Smart Job Application Automation System",
+    "createdBy": "1772441795037",
+    "roomId": "07st3e",
+    "status": "scheduled",
+    "createdAt": "2026-03-04T06:49:04.587Z"
+  },
+  {
+    "_id": "7d809b8c-e258-4a2c-9d31-e7fd4e746759",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2e4622d9-7833-4bf5-9827-d66dc6c1d17d"
+    ],
+    "scheduledAt": "2026-04-07T16:42",
+    "status": "scheduled",
+    "notes": "axc",
+    "createdAt": "2026-04-07T10:11:32.248794Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "cef90e3f-8195-4414-b24b-e6389c36a374",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2e4622d9-7833-4bf5-9827-d66dc6c1d17d"
+    ],
+    "scheduledAt": "2026-04-14T04:33",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-04-12T23:03:56.127717Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "cf5a3164-a0ed-49fa-b8dd-e0f7eef92d1a",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "2026-04-23T04:38",
+    "status": "scheduled",
+    "notes": "",
+    "createdAt": "2026-04-12T23:08:33.235182Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "08f67a8b-f299-4eb9-b731-e571cf31e89b",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "2026-04-13T11:19",
+    "status": "scheduled",
+    "notes": "get ready",
+    "createdAt": "2026-04-13T00:49:31.866778Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "d688fef3-c7f9-4d3c-ad02-8d68a44eff88",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "2026-04-13T11:58",
+    "status": "scheduled",
+    "notes": "lift the call",
+    "createdAt": "2026-04-13T06:30:52.555939Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "fcf04a43-9969-4667-842d-9fd1eb13d58c",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "60420-02-20T10:00",
+    "status": "scheduled",
+    "reason": "Product Demo",
+    "notes": "",
+    "createdAt": "2026-04-13T07:19:53.330898Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "b7d86950-203e-4699-ac70-aee795623e33",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "202610-04-14T10:30",
+    "status": "scheduled",
+    "reason": "Investment Discussion",
+    "notes": "Looking forward to our product demo!",
+    "createdAt": "2026-04-13T07:50:49.407442Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "95133844-cb37-40b3-af98-dbc8190b6305",
+    "participants": [
+      "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41"
+    ],
+    "scheduledAt": "202610-05-15T00:26",
+    "status": "scheduled",
+    "reason": "Investment Discussion",
+    "notes": "",
+    "createdAt": "2026-04-13T07:57:44.020825Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  },
+  {
+    "_id": "38f97239-537e-4971-9c19-c96bf81bbeab",
+    "participants": [
+      "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "2c83c0ba-cdc9-420a-8147-65d288496396"
+    ],
+    "scheduledAt": "2026-04-09T12:26",
+    "status": "scheduled",
+    "topic": "Investment Discussion",
+    "roomId": "36e96d673bbd",
+    "notes": "",
+    "createdAt": "2026-04-23T06:55:51.948098Z",
+    "createdBy": "2c83c0ba-cdc9-420a-8147-65d288496396"
+  }
+]

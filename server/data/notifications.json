@@ -1,0 +1,1233 @@
+[
+  {
+    "_id": "f428da39-bb1a-40a5-be66-33e8bfc6dab6",
+    "id": "8efec075-5056-49f8-8e57-4ac2c5dfec76",
+    "userId": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "type": "system",
+    "message": "New Investment Offer: $10000 from an investor! Message: undefined",
+    "relatedId": "3b530f3b-97ed-4539-9dd9-cebcb7d68c4e",
+    "createdAt": "2026-03-04T01:01:44.558Z",
+    "isRead": false,
+    "updatedAt": "2026-03-04T01:01:44.558Z",
+    "read": false
+  },
+  {
+    "_id": "30aa3684-9673-4c09-9675-338714fe457a",
+    "id": "0ac37542-5beb-46d8-8975-6b329cd97547",
+    "userId": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "type": "interest",
+    "message": "Investor someone is interested in \"FSM Test\"",
+    "relatedId": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "createdAt": "2026-03-04T01:01:44.644Z",
+    "updatedAt": "2026-03-04T01:01:44.644Z",
+    "read": false
+  },
+  {
+    "_id": "c76629fc-d91d-4cfd-a87d-b21bfd21b2c4",
+    "id": "f6d3db12-4a9c-4012-9b8a-58569ce76b98",
+    "userId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "type": "match",
+    "message": "Startup \"FSM Test\" accepted your interest! Full profile unlocked.",
+    "relatedId": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "createdAt": "2026-03-04T01:01:44.682Z",
+    "updatedAt": "2026-03-04T01:01:44.682Z",
+    "read": false
+  },
+  {
+    "_id": "ec77f5b6-30c4-419f-bc6f-7912f81bb52d",
+    "id": "1cb295d0-1e60-48d6-a9cd-28909c7a1ab7",
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "type": "system",
+    "message": "New call scheduled: \"Mentorship session - AutoApply AI \u00e2\u20ac\u201c Smart Job Application Automation System\" on 12/3/2026, 10:00:00 am",
+    "relatedId": "0a4eae9b-294b-4c5d-ab41-f19d9858e5d7",
+    "isRead": false,
+    "createdAt": "2026-03-04T02:09:54.019Z",
+    "updatedAt": "2026-03-04T02:09:54.019Z",
+    "read": false
+  },
+  {
+    "_id": "21e21da6-c848-40d7-ad21-481cdcb9d026",
+    "id": "1b82ede0-56e8-4f2f-a0e8-2b76df49378b",
+    "userId": "60784d3b-d22b-400b-a6bb-e2b6c1fc93a7",
+    "type": "system",
+    "message": "New call scheduled: \"Mentorship session - AutoApply AI \u00e2\u20ac\u201c Smart Job Application Automation System\" on 15/3/2026, 10:00:00 am",
+    "relatedId": "112b0ecc-0fa3-4c2f-a847-fed14c7071bd",
+    "isRead": false,
+    "createdAt": "2026-03-04T06:49:04.841Z",
+    "updatedAt": "2026-03-04T06:49:04.841Z",
+    "read": false
+  },
+  {
+    "_id": "21958100-d039-48c6-b305-12674ca38a53",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: abc",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity with you.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-07T10:10:36.866410Z",
+    "meta": {
+      "startupId": "31428c10-1e34-42de-9a72-2515302e107f",
+      "senderId": "2e4622d9-7833-4bf5-9827-d66dc6c1d17d",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "Healthcare",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "czx",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 44,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc czx seeking 25000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "abc"
+    }
+  },
+  {
+    "_id": "31630845-b004-47d9-984b-bf9338ca291f",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "A call has been scheduled for 2026-04-07T16:42.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-07T10:11:32.250795Z",
+    "meta": {
+      "callId": "7d809b8c-e258-4a2c-9d31-e7fd4e746759"
+    }
+  },
+  {
+    "_id": "74e864e3-aae8-4583-90e5-193d1515dbd2",
+    "userId": "2e4622d9-7833-4bf5-9827-d66dc6c1d17d",
+    "title": "Call Scheduled",
+    "message": "A call has been scheduled for 2026-04-07T16:42.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-07T10:11:32.266495Z",
+    "meta": {
+      "callId": "7d809b8c-e258-4a2c-9d31-e7fd4e746759"
+    }
+  },
+  {
+    "_id": "729bd7a3-b077-475b-b18a-e51bcb99fb44",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-14T04:33.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-12T23:03:56.129724Z",
+    "meta": {
+      "callId": "cef90e3f-8195-4414-b24b-e6389c36a374"
+    }
+  },
+  {
+    "_id": "a86e2f0e-8fbd-41f5-87a7-0320c1dce308",
+    "userId": "2e4622d9-7833-4bf5-9827-d66dc6c1d17d",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-14T04:33.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-12T23:03:56.146390Z",
+    "meta": {
+      "callId": "cef90e3f-8195-4414-b24b-e6389c36a374"
+    }
+  },
+  {
+    "_id": "edd9a2c1-196b-4182-b079-d32818f2bc3a",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: abc",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-12T23:06:00.871844Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "abc"
+    }
+  },
+  {
+    "_id": "4749ac58-3386-4a56-9d42-b65c27595cf2",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: FinFlow AI",
+    "message": "Hi, I'm reaching out regarding my startup \"FinFlow AI\". We are looking for investment.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-12T23:08:08.209335Z",
+    "meta": {
+      "startupId": "884cd3e2-c413-4694-bf2a-a29441c0e3f6",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 95.33,
+        "domain": "FinTech",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -150056,
+            "revenue": 1500562
+          },
+          "year2": {
+            "profit": 438914,
+            "revenue": 2926096
+          },
+          "year3": {
+            "profit": 1087907,
+            "revenue": 4351629
+          }
+        },
+        "fundingRequirement": 800000,
+        "investmentScore": 82,
+        "keywords": [
+          "platform",
+          "finflow",
+          "loans",
+          "scoring",
+          "digital",
+          "credit"
+        ],
+        "marketKeywords": [],
+        "recommendation": "Strong Buy",
+        "riskLabel": "Medium Risk",
+        "riskLevel": "Medium",
+        "startupScore": 85,
+        "successProbability": {
+          "probability": 95
+        },
+        "summary": [
+          "FinFlow AI A digital financial platform that provides instant loans, credit scoring, and payment solutions for small businesses using AI-driven risk analysis and customer behavior insights",
+          "The platform enables faster access to capital and smarter financial decisions",
+          "seeking 800000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "FinFlow AI"
+    }
+  },
+  {
+    "_id": "65a7df63-1ad8-449b-b41a-7c32637b786d",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-23T04:38.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-12T23:08:33.237506Z",
+    "meta": {
+      "callId": "cf5a3164-a0ed-49fa-b8dd-e0f7eef92d1a"
+    }
+  },
+  {
+    "_id": "6247c05c-2dbf-4ac6-b4b1-12601a354da2",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-23T04:38.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-12T23:08:33.252912Z",
+    "meta": {
+      "callId": "cf5a3164-a0ed-49fa-b8dd-e0f7eef92d1a"
+    }
+  },
+  {
+    "_id": "46f710e6-9436-4596-8375-2bb6fef8f49b",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-13T11:19.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-13T00:49:31.867777Z",
+    "meta": {
+      "callId": "08f67a8b-f299-4eb9-b731-e571cf31e89b"
+    }
+  },
+  {
+    "_id": "e00a9424-8e7b-4133-b195-dd33eeee1106",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-13T11:19.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-13T00:49:31.885111Z",
+    "meta": {
+      "callId": "08f67a8b-f299-4eb9-b731-e571cf31e89b"
+    }
+  },
+  {
+    "_id": "5631fd9e-f7ad-4a03-a01f-8c2782bdb440",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-13T11:58.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T06:30:52.558427Z",
+    "meta": {
+      "callId": "d688fef3-c7f9-4d3c-ad02-8d68a44eff88"
+    }
+  },
+  {
+    "_id": "1bb4f74c-625b-4fa3-a133-a85a651335ce",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Call scheduled for 2026-04-13T11:58.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T06:30:52.588763Z",
+    "meta": {
+      "callId": "d688fef3-c7f9-4d3c-ad02-8d68a44eff88"
+    }
+  },
+  {
+    "_id": "f24b9048-e9ed-4503-8304-7becf14e7181",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: abc",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-13T06:33:24.649720Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "abc"
+    }
+  },
+  {
+    "_id": "73723910-518a-4dd3-868b-da39627ad482",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: qdqaz",
+    "message": "Hi, I'm reaching out regarding my startup \"qdqaz\". We are looking for investment.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-13T06:34:20.775349Z",
+    "meta": {
+      "startupId": "6f7f287b-c376-4a3c-993e-a601c1fc3a3a",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "Healthcare",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "qdqaz",
+          "axz",
+          "dwac",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "qdqaz aXZ dwac seeking 250000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "qdqaz"
+    }
+  },
+  {
+    "_id": "1f49c7f4-2165-4d4f-b0c5-b65ffa4fb272",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: abc",
+    "message": "Priority: High - New Disruptive Fintech",
+    "type": "investment_request",
+    "isRead": false,
+    "createdAt": "2026-04-13T07:16:30.584050Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "1c59cfc5-f7ef-40f2-9427-d0b122bde164",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "abc"
+    }
+  },
+  {
+    "_id": "3fbd3f60-c2db-43c4-8ae5-047a4d4f54a3",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Reason: Product Demo at 60420-02-20T10:00.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T07:19:53.403034Z",
+    "meta": {
+      "callId": "fcf04a43-9969-4667-842d-9fd1eb13d58c"
+    }
+  },
+  {
+    "_id": "f24936fa-d955-421c-bd05-83bb7c84cdac",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Reason: Product Demo at 60420-02-20T10:00.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T07:19:53.640845Z",
+    "meta": {
+      "callId": "fcf04a43-9969-4667-842d-9fd1eb13d58c"
+    }
+  },
+  {
+    "_id": "328a5271-d5ea-4188-b300-7cb98297abe4",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Meeting with Demo Startup for Investment Discussion at 202610-04-14T10:30.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T07:50:49.437459Z",
+    "meta": {
+      "callId": "b7d86950-203e-4699-ac70-aee795623e33",
+      "partnerId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "partnerName": "Demo Startup"
+    }
+  },
+  {
+    "_id": "6d4c0542-9faa-432d-9919-973318a33978",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Meeting with Demo Investor for Investment Discussion at 202610-04-14T10:30.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-13T07:50:49.597272Z",
+    "meta": {
+      "callId": "b7d86950-203e-4699-ac70-aee795623e33",
+      "partnerId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "partnerName": "Demo Investor"
+    }
+  },
+  {
+    "_id": "17e46630-5a18-4142-b96b-c838e33c6720",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Meeting with Demo Startup for Investment Discussion at 202610-05-15T00:26.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-13T07:57:44.520735Z",
+    "meta": {
+      "callId": "95133844-cb37-40b3-af98-dbc8190b6305",
+      "partnerId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "partnerName": "Demo Startup"
+    }
+  },
+  {
+    "_id": "6848b75f-0db9-4d86-ad76-6cbe8c9a50bb",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Meeting with Demo Investor for Investment Discussion at 202610-05-15T00:26.",
+    "type": "call",
+    "isRead": true,
+    "createdAt": "2026-04-13T07:57:44.868248Z",
+    "meta": {
+      "callId": "95133844-cb37-40b3-af98-dbc8190b6305",
+      "partnerId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "partnerName": "Demo Investor"
+    }
+  },
+  {
+    "_id": "6671fb29-2ced-4ec7-a1fa-014343b1e766",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: abc",
+    "message": "Priority: High - Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-13T08:36:14.079474Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "de02ccca-22cb-4f2b-a3d0-88e2bfd00603",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "abc"
+    }
+  },
+  {
+    "_id": "7a64c3ea-7933-4630-9b95-5f5fc279e7e5",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: High - Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-13T13:41:51.902264Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "bfb4a50a-ea6f-45a9-8e6a-d5a3c6a7542e",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "900011fb-8cfa-46b6-95a4-56f4133b411b",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: High - Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-15T08:47:35.202655Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "24ad7d9f-5eeb-435f-8809-16db6068cb64",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "a1f35f82-a1cc-4871-af39-643472c17ac2",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-18T10:31:57.671181Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "87e5a8b7-2037-41d7-bce7-a3f1e31f9825",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: High - Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": false,
+    "createdAt": "2026-04-23T06:32:26.401412Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "c259c2ec-e95a-459c-8fb6-30e2afda6587",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "0e09d9a5-c326-44fd-aa59-b47e12f3797e",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: Low - Hi Demo Investor, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-23T06:39:36.481785Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "866ab73f-6720-4ffd-bec3-b018e6f1982f",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "0d1d16c8-08cf-4bb5-a7cf-2cdaf1bb0014",
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "title": "Call Scheduled",
+    "message": "Meeting: Investment Discussion at 2026-04-09T12:26.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-23T06:55:51.954243Z",
+    "meta": {
+      "callId": "38f97239-537e-4971-9c19-c96bf81bbeab",
+      "roomId": "36e96d673bbd",
+      "partnerId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+      "partnerName": "Demo Investor"
+    }
+  },
+  {
+    "_id": "cb4568a4-8ef6-4b42-bfd0-a2cf6caf90a5",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Call Scheduled",
+    "message": "Meeting: Investment Discussion at 2026-04-09T12:26.",
+    "type": "call",
+    "isRead": false,
+    "createdAt": "2026-04-23T06:55:51.987119Z",
+    "meta": {
+      "callId": "38f97239-537e-4971-9c19-c96bf81bbeab",
+      "roomId": "36e96d673bbd",
+      "partnerId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "partnerName": "Demo Startup"
+    }
+  },
+  {
+    "_id": "6adeb70e-325f-444b-85e4-a5d9972eca05",
+    "userId": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "title": "Investment Interest: FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform",
+    "message": "Priority: Low - Hi, I'm reaching out regarding my startup \"FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform\". We are looking for investment.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-23T08:43:14.958960Z",
+    "meta": {
+      "startupId": "dad68cdd-4523-4e4a-9797-3c33fb3d555c",
+      "requestId": "08f02d6a-03ec-41ee-bc6e-f0346f5506e0",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 87.32,
+        "domain": "Technology",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -91648,
+            "revenue": 916477
+          },
+          "year2": {
+            "profit": 268070,
+            "revenue": 1787131
+          },
+          "year3": {
+            "profit": 664446,
+            "revenue": 2657784
+          }
+        },
+        "fundingRequirement": 500000,
+        "investmentScore": 69,
+        "keywords": [
+          "investment",
+          "startup",
+          "fundnest",
+          "platform",
+          "funding",
+          "risk"
+        ],
+        "marketKeywords": [],
+        "recommendation": "Buy",
+        "riskLabel": "Medium Risk",
+        "riskLevel": "Medium",
+        "startupScore": 95,
+        "successProbability": {
+          "probability": 82
+        },
+        "summary": [
+          "FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform FundNest is an AI-driven web platform designed to connect startups with investors while helping investors make smarter funding decisions using data analysis and machine learning",
+          "The platform allows startups to create profiles, showcase their business ideas, and request funding",
+          "Investors can explore these startups and evaluate their potential using an intelligent risk analysis system"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform"
+    }
+  },
+  {
+    "_id": "b6eee007-f3b1-4761-8578-99b6c844e299",
+    "userId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "title": "Investment Interest: Demo Startup",
+    "message": "Priority: Low - Exec summary here",
+    "type": "investment_request",
+    "isRead": false,
+    "createdAt": "2026-04-24T09:51:51.370234Z",
+    "meta": {
+      "startupId": "",
+      "requestId": "22ee1609-48c6-4aa2-99e7-685f696f25e3",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {},
+      "startupName": "Demo Startup"
+    }
+  },
+  {
+    "_id": "a18943a7-fb7a-4e07-8a62-bbee860a3720",
+    "userId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: Low - Hi Shaik Env, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": false,
+    "createdAt": "2026-04-24T09:54:09.692043Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "e93da0b4-7b17-40d0-85be-f4b0b0d5eeae",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD"
+    }
+  },
+  {
+    "_id": "71d53081-b1e5-4e10-935b-01d69a1c614d",
+    "userId": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: High - Hi Shaik Env, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": false,
+    "createdAt": "2026-04-24T10:37:57.242553Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "b2cfde45-7779-4e94-89e0-eb38981414d5",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD",
+      "fundingGoal": 21856230.0,
+      "pitchDetails": {
+        "timeframe": "6",
+        "businessModel": "zsdfghjk",
+        "competition": "dfghjkl;",
+        "uvp": "dfghjkl;"
+      },
+      "communication": {
+        "method": "Video",
+        "availability": "uytrds"
+      },
+      "message": "Hi Shaik Env, I'd like to discuss an investment opportunity."
+    }
+  },
+  {
+    "_id": "2aabf63b-6f32-4014-bb0c-80cb7545be74",
+    "userId": "41dc9fb5-792f-4069-ad9d-42053693dc0a",
+    "title": "Investment Interest: AI Finance LTD",
+    "message": "Priority: Low - Hi FinTech User, I'd like to discuss an investment opportunity.",
+    "type": "investment_request",
+    "isRead": true,
+    "createdAt": "2026-04-25T02:16:31.919068Z",
+    "meta": {
+      "startupId": "20dc5562-229e-4969-9374-1b953664cdb8",
+      "requestId": "ef23274a-e19e-4f08-bd48-ebd65e74b81d",
+      "senderId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+      "analysis": {
+        "confidenceScore": 80,
+        "domain": "ECommerce",
+        "equityOffered": 10,
+        "financialProjections": {
+          "year1": {
+            "profit": -8531,
+            "revenue": 85312
+          },
+          "year2": {
+            "profit": 15484,
+            "revenue": 103228
+          },
+          "year3": {
+            "profit": 30286,
+            "revenue": 121144
+          }
+        },
+        "fundingRequirement": 50000,
+        "investmentScore": 18,
+        "keywords": [
+          "abc",
+          "new",
+          "market",
+          "seeking",
+          "funding"
+        ],
+        "marketKeywords": [
+          "market"
+        ],
+        "recommendation": "Reject",
+        "riskLabel": "High Risk",
+        "riskLevel": "High",
+        "startupScore": 46.25,
+        "successProbability": {
+          "probability": 21
+        },
+        "summary": [
+          "abc new market seeking 5000000 funding"
+        ],
+        "technologyKeywords": []
+      },
+      "startupName": "AI Finance LTD",
+      "fundingGoal": 100000.0,
+      "pitchDetails": {
+        "timeframe": "4",
+        "businessModel": "rwefw",
+        "competition": "egeevve",
+        "uvp": "hrebt"
+      },
+      "communication": {
+        "method": "Video",
+        "availability": "4"
+      },
+      "message": "Hi FinTech User, I'd like to discuss an investment opportunity."
+    }
+  }
+]

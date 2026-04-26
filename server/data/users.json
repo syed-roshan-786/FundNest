@@ -1,0 +1,206 @@
+[
+  {
+    "_id": "sai-user-id",
+    "email": "sai@startup.com",
+    "password": "password123",
+    "type": "student",
+    "name": "sai",
+    "createdAt": "2026-03-04T01:00:00.000Z"
+  },
+  {
+    "_id": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "email": "saleem_1772586104370@startup.com",
+    "password": "password123",
+    "type": "student",
+    "name": "Saleem Startup",
+    "createdAt": "2026-03-04T01:01:44.397Z"
+  },
+  {
+    "_id": "e34b910a-e435-4fcb-bed7-31809384beec",
+    "email": "shaik_1772586104370@investor.com",
+    "password": "password123",
+    "type": "investor",
+    "name": "Shaik Env",
+    "createdAt": "2026-03-04T01:01:44.416Z",
+    "investmentLimits": {
+      "min": 50000,
+      "max": 500000
+    },
+    "riskTolerance": "Low",
+    "preferredIndustries": [
+      "Environmental",
+      "Energy",
+      "Social Impact"
+    ]
+  },
+  {
+    "_id": "41dc9fb5-792f-4069-ad9d-42053693dc0a",
+    "email": "fintech_1772586104370@investor.com",
+    "password": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+    "type": "investor",
+    "name": "FinTech User",
+    "createdAt": "2026-03-04T01:01:44.436Z",
+    "investmentLimits": {
+      "min": 100000,
+      "max": 2000000
+    },
+    "riskTolerance": "Medium",
+    "preferredIndustries": [
+      "FinTech",
+      "Technology",
+      "ECommerce"
+    ],
+    "userType": "investor"
+  },
+  {
+    "_id": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "email": "saleem@test.com",
+    "password": "password123",
+    "name": "saleem",
+    "type": "startup",
+    "createdAt": "2026-03-04T01:24:45.560Z"
+  },
+  {
+    "_id": "shaik-test-id",
+    "email": "shaik@test.com",
+    "password": "password123",
+    "name": "shaik",
+    "type": "investor",
+    "createdAt": "2026-03-04T07:27:00.000Z"
+  },
+  {
+    "_id": "60784d3b-d22b-400b-a6bb-e2b6c1fc93a7",
+    "email": "sai@test.com",
+    "password": "password123",
+    "name": "sai",
+    "type": "startup",
+    "createdAt": "2026-03-04T06:47:11.563Z"
+  },
+  {
+    "_id": "484a6caf-ab1c-4cee-ab12-d98313140fef",
+    "email": "investor@example.com",
+    "password": "password",
+    "name": "investor",
+    "type": "startup",
+    "createdAt": "2026-03-07T11:26:02.949Z"
+  },
+  {
+    "_id": "eab99451-af80-4d98-bb0d-e6aac431c625",
+    "email": "test@test.com",
+    "password": "password123",
+    "type": "investor",
+    "name": "test",
+    "createdAt": "2026-03-14T22:17:04.768Z",
+    "investmentLimits": {
+      "min": 200000,
+      "max": 5000000
+    },
+    "riskTolerance": "High",
+    "preferredIndustries": [
+      "Technology",
+      "FinTech",
+      "Healthcare"
+    ]
+  },
+  {
+    "_id": "cab3abbe-5645-4b5c-ac79-6d605326cb1a",
+    "email": "teststudent@test.com",
+    "password": "password123",
+    "type": "student",
+    "name": "teststudent",
+    "createdAt": "2026-03-14T22:21:15.303Z",
+    "university": "Harvard University",
+    "major": "",
+    "year": "",
+    "gpa": "",
+    "bio": "",
+    "skills": [],
+    "achievements": [],
+    "interests": [],
+    "linkedin": "",
+    "github": "",
+    "portfolio": ""
+  },
+  {
+    "_id": "86bc8bb9-29b9-4a23-bdf3-af892bbe774c",
+    "name": "Saleem",
+    "email": "student@demo.com",
+    "password": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+    "userType": "student",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Demo Student",
+    "createdAt": "2026-04-07T09:59:45.978805Z",
+    "bio": "",
+    "university": "Crescent University",
+    "major": "CSE",
+    "academicYear": "Senior",
+    "gpa": "8.75",
+    "skills": "python Full stack",
+    "achievements": "",
+    "interests": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": ""
+  },
+  {
+    "_id": "2c83c0ba-cdc9-420a-8147-65d288496396",
+    "name": "Demo Investor",
+    "email": "investor@demo.com",
+    "password": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+    "userType": "investor",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Demo Investor",
+    "createdAt": "2026-04-07T09:59:46.022905Z",
+    "investmentLimits": {
+      "min": 100000,
+      "max": 3000000
+    },
+    "riskTolerance": "Medium",
+    "preferredIndustries": [
+      "Technology",
+      "FinTech",
+      "Education"
+    ],
+    "portfolio": [
+      {
+        "industry": "Technology",
+        "investedAmount": 1000000,
+        "returnOnInvestment": 10,
+        "riskCategory": "Medium",
+        "startupName": "fintech"
+      },
+      {
+        "industry": "Technology",
+        "investedAmount": 2000000,
+        "returnOnInvestment": 15,
+        "riskCategory": "High",
+        "startupName": "Crypto"
+      }
+    ]
+  },
+  {
+    "_id": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "name": "Demo Startup",
+    "email": "startup@demo.com",
+    "password": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+    "userType": "startup",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Demo Startup",
+    "createdAt": "2026-04-07T09:59:46.919850Z"
+  },
+  {
+    "_id": "2e4622d9-7833-4bf5-9827-d66dc6c1d17d",
+    "name": "mohit kumar",
+    "email": "mk079823@gmail.com",
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "userType": "startup",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=mohit kumar",
+    "createdAt": "2026-04-07T10:09:24.733423Z"
+  },
+  {
+    "_id": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "name": "mohit kumar",
+    "email": "dehalamandeep05@gmail.com",
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "userType": "startup",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=mohit kumar",
+    "createdAt": "2026-04-07T10:12:38.717253Z"
+  }
+]

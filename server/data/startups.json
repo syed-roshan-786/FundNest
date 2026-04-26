@@ -1,0 +1,1925 @@
+[
+  {
+    "_id": "3b530f3b-97ed-4539-9dd9-cebcb7d68c4e",
+    "name": "EcoBlock Waste 1772586104370",
+    "industry": "Environmental",
+    "description": "A waste management solution focused on recycling plastic utilizing solar energy and composting. Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas. Nature friendly.",
+    "tagline": "Smart recycling",
+    "stage": "Idea",
+    "fundingGoal": 50000,
+    "equityOffered": 5,
+    "userId": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedBy": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedDate": "2026-03-04T01:01:44.478Z",
+    "aiAnalysis": {
+      "domain": "Environmental",
+      "summary": [
+        "A waste management solution focused on recycling plastic utilizing solar energy and composting.",
+        "Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas.",
+        "Nature friendly."
+      ],
+      "keywords": [
+        "waste",
+        "management",
+        "solution",
+        "focused",
+        "recycling",
+        "plastic",
+        "utilizing",
+        "solar",
+        "energy",
+        "composting"
+      ],
+      "technologyKeywords": [
+        "solar"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 94,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 186065,
+          "profit": -18607
+        },
+        "year2": {
+          "revenue": 603197,
+          "profit": 90480
+        },
+        "year3": {
+          "revenue": 1890981,
+          "profit": 567294
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "solution",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "focused",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "recycling",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "A waste management solution focused on recycling plastic utilizing solar energy and composting.",
+            "score": 0.15527950310559183
+          },
+          {
+            "text": "Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas.",
+            "score": 0.15527950310559183
+          },
+          {
+            "text": "Nature friendly.",
+            "score": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    "status": "approved",
+    "fraudScore": {
+      "flagged": false,
+      "fraudScore": 0,
+      "riskLevel": "Low",
+      "reasons": []
+    },
+    "views": 0,
+    "interestedCount": 0,
+    "createdAt": "2026-03-04T01:01:44.478Z",
+    "updatedAt": "2026-03-04T01:01:44.478Z",
+    "id": "3b530f3b-97ed-4539-9dd9-cebcb7d68c4e",
+    "logo": "https://api.dicebear.com/7.x/identicon/svg?seed=3b530f3b-97ed-4539-9dd9-cebcb7d68c4e",
+    "location": "San Francisco, CA",
+    "founded": "2024",
+    "employees": "10+",
+    "fundingRaised": 15000,
+    "valuation": 500000,
+    "rating": 4.5,
+    "metrics": {
+      "revenue": 29900,
+      "growth": 12,
+      "customers": 57,
+      "monthlyRecurring": 2500,
+      "burnRate": 14200,
+      "runway": 18
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1536939459926-301728717817?auto=format&fit=crop&q=80&w=800"
+    ],
+    "competition": [
+      "Waste Management Inc",
+      "Recycle Track Systems"
+    ],
+    "achievements": [
+      "Winner of Green Innovation 2024",
+      "Recognized by Clean Earth Foundation"
+    ],
+    "founders": [
+      {
+        "name": "Eco Team",
+        "role": "Co-Founders",
+        "background": "Experts in sustainable engineering and waste management.",
+        "linkedin": "#"
+      }
+    ],
+    "investors": [
+      {
+        "name": "Sequoia Capital",
+        "amount": 15000,
+        "round": "Seed"
+      },
+      {
+        "name": "Y Combinator",
+        "amount": 5000,
+        "round": "Pre-Seed"
+      }
+    ],
+    "financials": [
+      {
+        "year": "2023",
+        "revenue": 1500,
+        "expenses": 2000,
+        "profit": -500
+      },
+      {
+        "year": "2024",
+        "revenue": 5000,
+        "expenses": 4500,
+        "profit": 500
+      },
+      {
+        "year": "2025",
+        "revenue": 12000,
+        "expenses": 8000,
+        "profit": 4000
+      }
+    ],
+    "socialImpact": {
+      "CarbonReduced": "45 Tons",
+      "PlasticRecycled": "120 Tons",
+      "JobsCreated": 25
+    }
+  },
+  {
+    "_id": "61bbd0df-8d22-4446-a3db-c197db758f7f",
+    "name": "Fraudulent Venture",
+    "industry": "FinTech",
+    "description": "spam guaranteed returns risk free guaranteed returns risk free guaranteed returns risk free spam spam spam spam spam spam",
+    "tagline": "Double your money",
+    "stage": "Idea",
+    "fundingGoal": 5000000,
+    "equityOffered": null,
+    "userId": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedBy": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedDate": "2026-03-04T01:01:44.515Z",
+    "status": "under_review",
+    "fraudScore": {
+      "flagged": true,
+      "fraudScore": 100,
+      "riskLevel": "High",
+      "reasons": [
+        "High funding request with insufficient description.",
+        "Keyword stuffing detected: \"spam\" repeated 7 times.",
+        "Suspicious phrase detected: \"guaranteed returns\"",
+        "Suspicious phrase detected: \"risk free\""
+      ]
+    },
+    "views": 0,
+    "interestedCount": 0,
+    "createdAt": "2026-03-04T01:01:44.517Z",
+    "updatedAt": "2026-03-04T01:01:44.515Z",
+    "id": "61bbd0df-8d22-4446-a3db-c197db758f7f",
+    "logo": "https://api.dicebear.com/7.x/identicon/svg?seed=61bbd0df-8d22-4446-a3db-c197db758f7f",
+    "location": "San Francisco, CA",
+    "founded": "2024",
+    "employees": "10+",
+    "fundingRaised": 15000,
+    "valuation": 500000,
+    "rating": 4.5,
+    "metrics": {
+      "revenue": 29900,
+      "growth": 12,
+      "customers": 57,
+      "monthlyRecurring": 2500,
+      "burnRate": 14200,
+      "runway": 18
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1536939459926-301728717817?auto=format&fit=crop&q=80&w=800"
+    ],
+    "competition": [
+      "Waste Management Inc",
+      "Recycle Track Systems"
+    ],
+    "achievements": [
+      "Winner of Green Innovation 2024",
+      "Recognized by Clean Earth Foundation"
+    ],
+    "founders": [
+      {
+        "name": "Eco Team",
+        "role": "Co-Founders",
+        "background": "Experts in sustainable engineering and waste management.",
+        "linkedin": "#"
+      }
+    ],
+    "investors": [
+      {
+        "name": "Sequoia Capital",
+        "amount": 15000,
+        "round": "Seed"
+      },
+      {
+        "name": "Y Combinator",
+        "amount": 5000,
+        "round": "Pre-Seed"
+      }
+    ],
+    "financials": [
+      {
+        "year": "2023",
+        "revenue": 1500,
+        "expenses": 2000,
+        "profit": -500
+      },
+      {
+        "year": "2024",
+        "revenue": 5000,
+        "expenses": 4500,
+        "profit": 500
+      },
+      {
+        "year": "2025",
+        "revenue": 12000,
+        "expenses": 8000,
+        "profit": 4000
+      }
+    ],
+    "socialImpact": {
+      "CarbonReduced": "45 Tons",
+      "PlasticRecycled": "120 Tons",
+      "JobsCreated": 25
+    },
+    "aiAnalysis": {
+      "domain": "Technology",
+      "summary": [
+        "spam guaranteed returns risk free guaranteed returns risk free guaranteed returns risk free spam spam spam spam spam spam"
+      ],
+      "keywords": [
+        "spam",
+        "guaranteed",
+        "returns",
+        "risk",
+        "free"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 65.26315789473685,
+      "startupScore": 49.75,
+      "successProbability": {
+        "probability": 44
+      },
+      "financialProjections": {
+        "year1": 0,
+        "year2": 0,
+        "year3": 0
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "investmentScore": 19,
+      "riskLabel": "Very High Risk",
+      "recommendation": "Reject",
+      "debug": {
+        "tfidf": [
+          {
+            "term": "spam",
+            "weight": 2.147969736080383
+          },
+          {
+            "term": "guaranteed",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "returns",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "risk",
+            "weight": 0.9205584583201641
+          },
+          {
+            "term": "free",
+            "weight": 0.9205584583201641
+          }
+        ],
+        "textRank": [
+          {
+            "text": "spam guaranteed returns risk free guaranteed returns risk free guaranteed returns risk free spam spam spam spam spam spam",
+            "score": 0.15000000000000002
+          }
+        ]
+      }
+    }
+  },
+  {
+    "_id": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "name": "FSM Test",
+    "industry": "Environmental",
+    "description": "A waste management solution focused on recycling plastic utilizing solar energy and composting. Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas. Nature friendly.",
+    "tagline": "Smart recycling",
+    "stage": "Idea",
+    "fundingGoal": 50000,
+    "equityOffered": 5,
+    "userId": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedBy": "be2513ea-6a19-43fc-8fde-dbe28085a79c",
+    "submittedDate": "2026-03-04T01:01:44.602Z",
+    "aiAnalysis": {
+      "domain": "Environmental",
+      "summary": [
+        "A waste management solution focused on recycling plastic utilizing solar energy and composting.",
+        "Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas.",
+        "Nature friendly."
+      ],
+      "keywords": [
+        "waste",
+        "management",
+        "solution",
+        "focused",
+        "recycling",
+        "plastic",
+        "utilizing",
+        "solar",
+        "energy",
+        "composting"
+      ],
+      "technologyKeywords": [
+        "solar"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 77,
+      "successProbability": {
+        "probability": 94,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "65.5"
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 186065,
+          "profit": -18607
+        },
+        "year2": {
+          "revenue": 603197,
+          "profit": 90480
+        },
+        "year3": {
+          "revenue": 1890981,
+          "profit": 567294
+        }
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "waste",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "management",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "solution",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "focused",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "recycling",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "A waste management solution focused on recycling plastic utilizing solar energy and composting.",
+            "score": 0.15527950310559183
+          },
+          {
+            "text": "Purely environmental project reducing carbon footprint and enhancing green sustainability in urban areas.",
+            "score": 0.15527950310559183
+          },
+          {
+            "text": "Nature friendly.",
+            "score": 0.15000000000000002
+          }
+        ]
+      }
+    },
+    "status": "approved",
+    "fraudScore": {
+      "flagged": false,
+      "fraudScore": 40,
+      "riskLevel": "Medium",
+      "reasons": [
+        "High similarity (100.0%) with another startup."
+      ]
+    },
+    "views": 0,
+    "interestedCount": 0,
+    "createdAt": "2026-03-04T01:01:44.603Z",
+    "updatedAt": "2026-03-04T01:01:44.602Z",
+    "id": "3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "logo": "https://api.dicebear.com/7.x/identicon/svg?seed=3600ce4f-0a50-4aeb-a092-70af041f4ded",
+    "location": "San Francisco, CA",
+    "founded": "2024",
+    "employees": "10+",
+    "fundingRaised": 15000,
+    "valuation": 500000,
+    "rating": 4.5,
+    "metrics": {
+      "revenue": 29900,
+      "growth": 12,
+      "customers": 57,
+      "monthlyRecurring": 2500,
+      "burnRate": 14200,
+      "runway": 18
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=800",
+      "https://images.unsplash.com/photo-1536939459926-301728717817?auto=format&fit=crop&q=80&w=800"
+    ],
+    "competition": [
+      "Waste Management Inc",
+      "Recycle Track Systems"
+    ],
+    "achievements": [
+      "Winner of Green Innovation 2024",
+      "Recognized by Clean Earth Foundation"
+    ],
+    "founders": [
+      {
+        "name": "Eco Team",
+        "role": "Co-Founders",
+        "background": "Experts in sustainable engineering and waste management.",
+        "linkedin": "#"
+      }
+    ],
+    "investors": [
+      {
+        "name": "Sequoia Capital",
+        "amount": 15000,
+        "round": "Seed"
+      },
+      {
+        "name": "Y Combinator",
+        "amount": 5000,
+        "round": "Pre-Seed"
+      }
+    ],
+    "financials": [
+      {
+        "year": "2023",
+        "revenue": 1500,
+        "expenses": 2000,
+        "profit": -500
+      },
+      {
+        "year": "2024",
+        "revenue": 5000,
+        "expenses": 4500,
+        "profit": 500
+      },
+      {
+        "year": "2025",
+        "revenue": 12000,
+        "expenses": 8000,
+        "profit": 4000
+      }
+    ],
+    "socialImpact": {
+      "CarbonReduced": "45 Tons",
+      "PlasticRecycled": "120 Tons",
+      "JobsCreated": 25
+    }
+  },
+  {
+    "_id": "fbcd1f9d-1b7a-4527-965a-3262e149991d",
+    "name": "TechCorp",
+    "industry": "CleanTech",
+    "description": "slean techonology",
+    "tagline": "solar cleaning",
+    "stage": "Pre-Series A",
+    "fundingGoal": 10000,
+    "equityOffered": null,
+    "userId": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "submittedBy": "a8bddff8-4368-49fe-a675-e53872f34873",
+    "submittedDate": "2026-03-04T01:26:09.673Z",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "summary": [
+        "slean techonology"
+      ],
+      "keywords": [
+        "slean",
+        "techonology"
+      ],
+      "technologyKeywords": [
+        "slean",
+        "techonology"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "confidenceScore": 85,
+      "startupScore": 79,
+      "successProbability": {
+        "probability": 95,
+        "confidenceImpact": "85.0",
+        "riskImpact": "30.0",
+        "interactionBoost": "67.2"
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 198789,
+          "profit": -19879
+        },
+        "year2": {
+          "revenue": 671463,
+          "profit": 100719
+        },
+        "year3": {
+          "revenue": 2417924,
+          "profit": 725377
+        },
+        "breakEvenYear": 2,
+        "roi": 1512.44,
+        "CAGR": 248.76,
+        "domainMultiplier": 1.25,
+        "riskMultiplier": 0.75,
+        "TAM": 4000000
+      },
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "debug": {
+        "tfidf": [
+          {
+            "term": "slean",
+            "weight": 0.3068528194400547
+          },
+          {
+            "term": "techonology",
+            "weight": 0.3068528194400547
+          }
+        ],
+        "textRank": [
+          {
+            "text": "slean techonology",
+            "score": 1
+          }
+        ]
+      }
+    },
+    "status": "approved",
+    "fraudScore": {
+      "flagged": false,
+      "fraudScore": 0,
+      "riskLevel": "Low",
+      "reasons": []
+    },
+    "views": 0,
+    "interestedCount": 0,
+    "createdAt": "2026-03-04T01:26:09.675Z",
+    "updatedAt": "2026-03-05T05:57:35.647Z"
+  },
+  {
+    "_id": "20dc5562-229e-4969-9374-1b953664cdb8",
+    "name": "AI Finance LTD",
+    "industry": "FinTech",
+    "description": "",
+    "tagline": "",
+    "stage": "Series A",
+    "fundingGoal": 5000000,
+    "equityOffered": 79,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:01:51.070478Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "ECommerce",
+      "keywords": [
+        "abc",
+        "new",
+        "market",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [
+        "market"
+      ],
+      "riskLevel": "High",
+      "startupScore": 46.25,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 103228,
+          "profit": 15484
+        },
+        "year3": {
+          "revenue": 121144,
+          "profit": 30286
+        }
+      },
+      "investmentScore": 18,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "abc new market seeking 5000000 funding"
+      ]
+    },
+    "location": "",
+    "founded": "Roshan",
+    "teamSize": 3,
+    "website": "",
+    "valuation": 100000,
+    "revenue": 500000,
+    "customers": 30,
+    "growthRate": 15,
+    "businessModel": "",
+    "targetMarket": "",
+    "leadershipTeam": "",
+    "achievements": ""
+  },
+  {
+    "_id": "6f7f287b-c376-4a3c-993e-a601c1fc3a3a",
+    "name": "qdqaz",
+    "industry": "Technology",
+    "description": "aXZ dwac",
+    "tagline": "QDAXZC",
+    "stage": "Scale",
+    "fundingGoal": 250000000,
+    "equityOffered": 2,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:02:53.103223Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "qdqaz",
+        "axz",
+        "dwac",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 46.25,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 103228,
+          "profit": 15484
+        },
+        "year3": {
+          "revenue": 121144,
+          "profit": 30286
+        }
+      },
+      "investmentScore": 18,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "qdqaz aXZ dwac seeking 250000000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "b5fb3462-7721-4c83-bc16-9376340398cd",
+    "name": "csxz",
+    "industry": "Technology",
+    "description": "axSZ",
+    "tagline": "saxcz",
+    "stage": "Scale",
+    "fundingGoal": 25020000,
+    "equityOffered": 3,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:03:28.886417Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "csxz",
+        "axsz",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 103228,
+          "profit": 15484
+        },
+        "year3": {
+          "revenue": 121144,
+          "profit": 30286
+        }
+      },
+      "investmentScore": 18,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "csxz axSZ seeking 25020000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "31428c10-1e34-42de-9a72-2515302e107f",
+    "name": "abc",
+    "industry": "Technology",
+    "description": "czx",
+    "tagline": "ddcx",
+    "stage": "Idea",
+    "fundingGoal": 25000,
+    "equityOffered": 3,
+    "userId": "2e4622d9-7833-4bf5-9827-d66dc6c1d17d",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:10:02.430788Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "abc",
+        "czx",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 103228,
+          "profit": 15484
+        },
+        "year3": {
+          "revenue": 121144,
+          "profit": 30286
+        }
+      },
+      "investmentScore": 18,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "abc czx seeking 25000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "24f9b0e3-6bbb-4bd3-ae67-c83406bab05e",
+    "name": "abcdef",
+    "industry": "Technology",
+    "description": "aCZx vc",
+    "tagline": "aD",
+    "stage": "Prototype",
+    "fundingGoal": 50000,
+    "equityOffered": 5,
+    "userId": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:13:19.188999Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "abcdef",
+        "aczx",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 103228,
+          "profit": 15484
+        },
+        "year3": {
+          "revenue": 121144,
+          "profit": 30286
+        }
+      },
+      "investmentScore": 18,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "abcdef aCZx vc seeking 50000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "eb2bdeca-33ac-4bf4-a10b-62ff30952a04",
+    "name": "aZxdc",
+    "industry": "Technology",
+    "description": "Zxcvb",
+    "tagline": "Zxcvb",
+    "stage": "Prototype",
+    "fundingGoal": 52200,
+    "equityOffered": 6,
+    "userId": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:18:52.537990Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "azxdc",
+        "zxcvb",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 20
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 85312,
+          "profit": -8531
+        },
+        "year2": {
+          "revenue": 102375,
+          "profit": 15356
+        },
+        "year3": {
+          "revenue": 119437,
+          "profit": 29859
+        }
+      },
+      "investmentScore": 17,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "aZxdc Zxcvb seeking 52200 funding"
+      ]
+    }
+  },
+  {
+    "_id": "b977ab29-e821-48ca-ac93-8de681eb97da",
+    "name": "axcADFGBHMNJDFGHN",
+    "industry": "Technology",
+    "description": "xzcvBNADFGHADFBGN",
+    "tagline": "xzcXZCV BN",
+    "stage": "MVP",
+    "fundingGoal": 42000,
+    "equityOffered": 5,
+    "userId": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:25:32.203215Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "axcadfgbhmnjdfghn",
+        "xzcvbnadfghadfbgn",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 14
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 81460,
+          "profit": -8146
+        },
+        "year2": {
+          "revenue": 92865,
+          "profit": 13930
+        },
+        "year3": {
+          "revenue": 104269,
+          "profit": 26067
+        }
+      },
+      "investmentScore": 13,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "axcADFGBHMNJDFGHN xzcvBNADFGHADFBGN seeking 42000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "4e7a46b3-e24b-4d92-ad51-0946cf1ac583",
+    "name": "adcfsdgfnh",
+    "industry": "Technology",
+    "description": "dsfbgvnvgdzsasdfgbngvfd",
+    "tagline": "adzfsdxvfcbgn a",
+    "stage": "MVP",
+    "fundingGoal": 50000,
+    "equityOffered": 85,
+    "userId": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:26:36.709849Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "adcfsdgfnh",
+        "dsfbgvnvgdzsasdfgbngvfd",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 44.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 14
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 81460,
+          "profit": -8146
+        },
+        "year2": {
+          "revenue": 92865,
+          "profit": 13930
+        },
+        "year3": {
+          "revenue": 104269,
+          "profit": 26067
+        }
+      },
+      "investmentScore": 13,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "adcfsdgfnh dsfbgvnvgdzsasdfgbngvfd seeking 50000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "70f5669e-cbc0-4072-bd27-35514f6d4420",
+    "name": "daefgh",
+    "industry": "Technology",
+    "description": "AXDCFBGHNM\u1e46VBDZSA",
+    "tagline": "adfgbjmn,ngfda",
+    "stage": "Prototype",
+    "fundingGoal": 500000,
+    "equityOffered": 5,
+    "userId": "a0b4329c-22da-47d1-b215-6577d89f1a4e",
+    "teamMembers": [],
+    "submittedDate": "2026-04-07T10:44:49.807600Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "daefgh",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 35.5,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 10
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 78285,
+          "profit": -7828
+        },
+        "year2": {
+          "revenue": 86114,
+          "profit": 12917
+        },
+        "year3": {
+          "revenue": 93942,
+          "profit": 23486
+        }
+      },
+      "investmentScore": 8,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "daefgh AXDCFBGHNM\u1e46VBDZSA seeking 500000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "3adea063-fe4c-4799-80f1-ca6e4b95aafe",
+    "name": "edge",
+    "industry": "Technology",
+    "description": "new market winner",
+    "tagline": "one liner",
+    "stage": "Growth",
+    "fundingGoal": 50000,
+    "equityOffered": 5,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-08T07:41:52.328067Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "ECommerce",
+      "keywords": [
+        "edge",
+        "new",
+        "market",
+        "winner",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [
+        "market"
+      ],
+      "riskLevel": "High",
+      "startupScore": 46.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 20
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 90311,
+          "profit": -9031
+        },
+        "year2": {
+          "revenue": 108374,
+          "profit": 16256
+        },
+        "year3": {
+          "revenue": 126436,
+          "profit": 31609
+        }
+      },
+      "investmentScore": 17,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "edge new market winner seeking 50000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "b882f9b3-61ee-4189-b7dc-8fc18285c405",
+    "name": "adcvfgcvxczx",
+    "industry": "Technology",
+    "description": "zcxvb nbvczZXCvbn bcvxz",
+    "tagline": "ZCxvbnvcxz",
+    "stage": "Scale",
+    "fundingGoal": 50000,
+    "equityOffered": 5,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-08T07:54:57.488998Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "adcvfgcvxczx",
+        "zcxvb",
+        "nbvczzxcvbn",
+        "bcvxz",
+        "seeking",
+        "funding"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "startupScore": 46.0,
+      "confidenceScore": 80.0,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 20
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 90311,
+          "profit": -9031
+        },
+        "year2": {
+          "revenue": 108374,
+          "profit": 16256
+        },
+        "year3": {
+          "revenue": 126436,
+          "profit": 31609
+        }
+      },
+      "investmentScore": 17,
+      "riskLabel": "High Risk",
+      "recommendation": "Reject",
+      "summary": [
+        "adcvfgcvxczx zcxvb nbvczZXCvbn bcvxz seeking 50000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "81a4bcfe-2e84-46ef-b2e7-590c9bc1cd29",
+    "name": "Agriculture AI",
+    "industry": "Technology",
+    "description": "AI-powered platform for smart agriculture using satellite data, IoT sensors, and predictive analytics to help farmers optimize crop yield, reduce water usage, and detect diseases early. The system provides real-time insights and automated recommendations.",
+    "tagline": "AI-powered farming platform that uses satellite data and analytics to boost crop yield and reduce resource waste.",
+    "stage": "Prototype",
+    "fundingGoal": 50000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-08T08:08:35.318311Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "keywords": [
+        "sensors",
+        "platform",
+        "iot",
+        "powered",
+        "using",
+        "data",
+        "smart",
+        "predictive"
+      ],
+      "technologyKeywords": [
+        "iot",
+        "data"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 99,
+      "confidenceScore": 95.12,
+      "fundingRequirement": 50000,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 26
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 101250,
+          "profit": -10125
+        },
+        "year2": {
+          "revenue": 127575,
+          "profit": 19136
+        },
+        "year3": {
+          "revenue": 153900,
+          "profit": 38475
+        }
+      },
+      "investmentScore": 39,
+      "recommendation": "Reject",
+      "summary": [
+        "Agriculture AI AI-powered platform for smart agriculture using satellite data, IoT sensors, and predictive analytics to help farmers optimize crop yield, reduce water usage, and detect diseases early",
+        "The system provides real-time insights and automated recommendations",
+        "seeking 50000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "884cd3e2-c413-4694-bf2a-a29441c0e3f6",
+    "name": "FinFlow AI",
+    "industry": "Technology",
+    "description": "A digital financial platform that provides instant loans, credit scoring, and payment solutions for small businesses using AI-driven risk analysis and customer behavior insights. The platform enables faster access to capital and smarter financial decisions.",
+    "tagline": "AI-driven financial solutions for small businesses",
+    "stage": "MVP",
+    "fundingGoal": 800000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-08T08:20:49.315736Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "FinTech",
+      "keywords": [
+        "platform",
+        "finflow",
+        "loans",
+        "scoring",
+        "digital",
+        "credit"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 85,
+      "confidenceScore": 95.33,
+      "fundingRequirement": 800000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 95
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 1500562,
+          "profit": -150056
+        },
+        "year2": {
+          "revenue": 2926096,
+          "profit": 438914
+        },
+        "year3": {
+          "revenue": 4351629,
+          "profit": 1087907
+        }
+      },
+      "investmentScore": 82,
+      "recommendation": "Strong Buy",
+      "summary": [
+        "FinFlow AI A digital financial platform that provides instant loans, credit scoring, and payment solutions for small businesses using AI-driven risk analysis and customer behavior insights",
+        "The platform enables faster access to capital and smarter financial decisions",
+        "seeking 800000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "e540b062-f3bc-4e67-97e5-adf2d0e58fb0",
+    "name": "AgriSmart AI",
+    "industry": "Technology",
+    "description": "AI-powered platform for smart agriculture using satellite data, IoT sensors, and predictive analytics to help farmers optimize crop yield, reduce water usage, and detect diseases early. The system provides real-time insights and automated recommendations. We are seeking \u20b9500000 funding to scale our prototype and expand to rural markets.",
+    "tagline": "AI-powered smart farming for higher yield and sustainability",
+    "stage": "Prototype",
+    "fundingGoal": 500000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-12T23:56:46.724095Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "keywords": [
+        "satellite",
+        "platform",
+        "using",
+        "funding",
+        "smart",
+        "agrismart"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 85,
+      "confidenceScore": 91.82,
+      "fundingRequirement": 500000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 95
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 916477,
+          "profit": -91648
+        },
+        "year2": {
+          "revenue": 1787131,
+          "profit": 268070
+        },
+        "year3": {
+          "revenue": 2657784,
+          "profit": 664446
+        }
+      },
+      "investmentScore": 82,
+      "recommendation": "Strong Buy",
+      "summary": [
+        "AgriSmart AI AI-powered platform for smart agriculture using satellite data, IoT sensors, and predictive analytics to help farmers optimize crop yield, reduce water usage, and detect diseases early",
+        "The system provides real-time insights and automated recommendations",
+        "We are seeking \u20b9500000 funding to scale our prototype and expand to rural markets"
+      ]
+    }
+  },
+  {
+    "_id": "316dbb42-1c76-47c5-9dc8-78a25ace6433",
+    "name": "MediPredict",
+    "industry": "Technology",
+    "description": "AI-based healthcare platform enabling remote diagnosis, telemedicine, and predictive health monitoring. The platform analyzes patient data to provide early detection of diseases and improve treatment outcomes. We are seeking \u20b91200000 funding to scale operations and integrate hospital systems.",
+    "tagline": "AI-driven healthcare for faster diagnosis",
+    "stage": "Growth",
+    "fundingGoal": 1200000,
+    "equityOffered": 15,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T00:13:00.317741Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "based",
+        "enabling",
+        "funding",
+        "diagnosis",
+        "healthcare",
+        "telemedicine"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 85,
+      "confidenceScore": 91.86,
+      "fundingRequirement": 1200000.0,
+      "equityOffered": 20,
+      "successProbability": {
+        "probability": 95
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 2309982,
+          "profit": -230998
+        },
+        "year2": {
+          "revenue": 4504465,
+          "profit": 675670
+        },
+        "year3": {
+          "revenue": 6698948,
+          "profit": 1674737
+        }
+      },
+      "investmentScore": 82,
+      "recommendation": "Strong Buy",
+      "summary": [
+        "MediPredict AI-based healthcare platform enabling remote diagnosis, telemedicine, and predictive health monitoring",
+        "The platform analyzes patient data to provide early detection of diseases and improve treatment outcomes",
+        "We are seeking \u20b91200000 funding to scale operations and integrate hospital systems"
+      ]
+    }
+  },
+  {
+    "_id": "70a8b4ea-5157-4ec9-8499-a140bbe9cb1c",
+    "name": "CropSense AI",
+    "industry": "Technology",
+    "description": "CropSense AI uses satellite imagery, IoT sensors, and machine learning to provide farmers with real-time insights on soil health, crop conditions, and irrigation needs. The platform helps increase yield by up to 30% while reducing water usage. We are seeking \u20b9800000 funding to scale across multiple states and onboard 10,000 farmers.",
+    "tagline": "CropSense AI",
+    "stage": "Growth",
+    "fundingGoal": 800000,
+    "equityOffered": 12,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T00:24:43.775987Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "keywords": [
+        "funding",
+        "farmers",
+        "cropsense",
+        "imagery",
+        "seeking",
+        "sensors"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 85,
+      "confidenceScore": 91.38,
+      "fundingRequirement": 30.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 21
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 34695,
+          "profit": -3470
+        },
+        "year2": {
+          "revenue": 41981,
+          "profit": 6297
+        },
+        "year3": {
+          "revenue": 49267,
+          "profit": 12317
+        }
+      },
+      "investmentScore": 26,
+      "recommendation": "Reject",
+      "summary": [
+        "CropSense AI CropSense AI uses satellite imagery, IoT sensors, and machine learning to provide farmers with real-time insights on soil health, crop conditions, and irrigation needs",
+        "The platform helps increase yield by up to 30% while reducing water usage",
+        "We are seeking \u20b9800000 funding to scale across multiple states and onboard 10,000 farmers"
+      ]
+    }
+  },
+  {
+    "_id": "65a876d0-0347-458e-8787-a127401ec597",
+    "name": "GreenCart",
+    "industry": "ECommerce",
+    "description": "GreenCart delivers organic and eco-friendly groceries using sustainable packaging. We are seeking \u20b9300000 funding to expand logistics and customer base.",
+    "tagline": "Eco-friendly grocery delivery",
+    "stage": "Prototype",
+    "fundingGoal": 300000,
+    "equityOffered": 8,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T00:33:28.686699Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "friendly",
+        "sustainable",
+        "organic",
+        "funding",
+        "delivers",
+        "seeking"
+      ],
+      "technologyKeywords": [
+        "sustainable"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 78.0,
+      "confidenceScore": 97.67,
+      "fundingRequirement": 300000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 79
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 583736,
+          "profit": -58374
+        },
+        "year2": {
+          "revenue": 1138285,
+          "profit": 170743
+        },
+        "year3": {
+          "revenue": 1692834,
+          "profit": 423208
+        }
+      },
+      "investmentScore": 67,
+      "recommendation": "Buy",
+      "summary": [
+        "GreenCart GreenCart delivers organic and eco-friendly groceries using sustainable packaging",
+        "We are seeking \u20b9300000 funding to expand logistics and customer base",
+        "seeking 300000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "36df6d2d-33c0-401c-8520-73070d6b63ea",
+    "name": "HealthPredict AI",
+    "industry": "Technology",
+    "description": "HealthPredict AI leverages deep learning and medical data analytics to predict diseases at early stages. It integrates with hospitals and wearable devices to monitor patient health in real time. The platform aims to reduce diagnosis time by 40% and improve treatment outcomes. Seeking \u20b91500000 funding to expand infrastructure and partner with healthcare providers.",
+    "tagline": "AI-driven early disease detection platform",
+    "stage": "Growth",
+    "fundingGoal": 1500000,
+    "equityOffered": 15,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T00:40:20.448624Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "time",
+        "learning",
+        "seeking",
+        "healthpredict",
+        "funding",
+        "medical"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 95,
+      "confidenceScore": 93.79,
+      "fundingRequirement": 40.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 72
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 34695,
+          "profit": -3470
+        },
+        "year2": {
+          "revenue": 48920,
+          "profit": 7338
+        },
+        "year3": {
+          "revenue": 63145,
+          "profit": 15786
+        }
+      },
+      "investmentScore": 66,
+      "recommendation": "Buy",
+      "summary": [
+        "HealthPredict AI HealthPredict AI leverages deep learning and medical data analytics to predict diseases at early stages",
+        "It integrates with hospitals and wearable devices to monitor patient health in real time",
+        "The platform aims to reduce diagnosis time by 40% and improve treatment outcomes"
+      ]
+    }
+  },
+  {
+    "_id": "1a2a8cb6-78bb-4564-bc3d-6fc003f03c62",
+    "name": "HealthTech AI",
+    "industry": "Healthcare",
+    "description": "We are building a platform that uses advanced AI diagnostics for hospitals to reduce errors. Seeking",
+    "tagline": "Advanced AI diagnostics for hospitals",
+    "stage": "Prototype",
+    "fundingGoal": 500000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T08:54:06.500964Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "keywords": [
+        "advanced",
+        "uses",
+        "reduce",
+        "platform",
+        "healthtech",
+        "hospitals"
+      ],
+      "technologyKeywords": [
+        "healthtech"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 83.3,
+      "confidenceScore": 98,
+      "fundingRequirement": 500000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 81
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 916477,
+          "profit": -91648
+        },
+        "year2": {
+          "revenue": 1787131,
+          "profit": 268070
+        },
+        "year3": {
+          "revenue": 2657784,
+          "profit": 664446
+        }
+      },
+      "investmentScore": 69,
+      "recommendation": "Buy",
+      "summary": [
+        "HealthTech AI We are building a platform that uses advanced AI diagnostics for hospitals to reduce errors",
+        "Seeking seeking 500000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "4573db12-0af6-4ab2-9962-077fc9ec998f",
+    "name": "FinFlow AI",
+    "industry": "FinTech",
+    "description": "Advanced AI solutions for financial payments and wallet management.",
+    "tagline": "Advanced AI solutions for financial payments",
+    "stage": "Idea",
+    "fundingGoal": 500000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T09:30:53.436551Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "FinTech",
+      "keywords": [
+        "advanced",
+        "funding",
+        "solutions",
+        "finflow",
+        "wallet",
+        "financial"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 77.6,
+      "confidenceScore": 98,
+      "fundingRequirement": 500000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 79
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 886629,
+          "profit": -88663
+        },
+        "year2": {
+          "revenue": 1728927,
+          "profit": 259339
+        },
+        "year3": {
+          "revenue": 2571225,
+          "profit": 642806
+        }
+      },
+      "investmentScore": 67,
+      "recommendation": "Buy",
+      "summary": [
+        "FinFlow AI Advanced AI solutions for financial payments and wallet management",
+        "seeking 500000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "ceba3262-1547-40b0-a8a2-d27bef988e47",
+    "name": "Resume",
+    "industry": "Technology",
+    "description": "SYratuop",
+    "tagline": "pitch",
+    "stage": "Idea",
+    "fundingGoal": 400000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-13T13:38:30.840095Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Healthcare",
+      "keywords": [
+        "seeking",
+        "funding",
+        "syratuop",
+        "resume"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "riskLabel": "High Risk",
+      "startupScore": 44.5,
+      "confidenceScore": 93.0,
+      "fundingRequirement": 400000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 69
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 559538,
+          "profit": -55954
+        },
+        "year2": {
+          "revenue": 1091098,
+          "profit": 163665
+        },
+        "year3": {
+          "revenue": 1622659,
+          "profit": 405665
+        }
+      },
+      "investmentScore": 47,
+      "recommendation": "Hold",
+      "summary": [
+        "Resume SYratuop seeking 400000 funding"
+      ]
+    }
+  },
+  {
+    "_id": "3e6a383b-4cd1-49b3-b715-1f900f0e2460",
+    "name": "Ai finance Tech",
+    "industry": "FinTech",
+    "description": "finance prediytive by ai",
+    "tagline": "fintech",
+    "stage": "Idea",
+    "fundingGoal": 100000,
+    "equityOffered": 5,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-15T08:44:55.468909Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "FinTech",
+      "keywords": [
+        "fund",
+        "tech",
+        "seek",
+        "prediytive",
+        "finance"
+      ],
+      "technologyKeywords": [
+        "tech"
+      ],
+      "marketKeywords": [],
+      "riskLevel": "High",
+      "riskLabel": "High Risk",
+      "startupScore": 58.1,
+      "confidenceScore": 83.0,
+      "fundingRequirement": 100000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 49
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 128217,
+          "profit": -12822
+        },
+        "year2": {
+          "revenue": 171811,
+          "profit": 25772
+        },
+        "year3": {
+          "revenue": 215405,
+          "profit": 53851
+        }
+      },
+      "investmentScore": 38,
+      "recommendation": "Hold",
+      "summary": [
+        "Ai finance Tech finance prediytive by ai seeking 100000 funding"
+      ]
+    },
+    "valuation": 0,
+    "revenue": 0,
+    "customers": 0,
+    "growthRate": 0,
+    "location": "",
+    "founded": "",
+    "website": "",
+    "businessModel": "",
+    "targetMarket": "",
+    "leadershipTeam": "",
+    "achievements": "",
+    "teamSize": 3
+  },
+  {
+    "_id": "dad68cdd-4523-4e4a-9797-3c33fb3d555c",
+    "name": "FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform",
+    "industry": "Technology",
+    "description": "FundNest is an AI-driven web platform designed to connect startups with investors while helping investors make smarter funding decisions using data analysis and machine learning.\n\nThe platform allows startups to create profiles, showcase their business ideas, and request funding. Investors can explore these startups and evaluate their potential using an intelligent risk analysis system.\n\nThe core feature of FundNest is its predictive analysis module, which uses machine learning algorithms to calculate a startup\u2019s risk score based on factors like investment distribution, startup category, and funding patterns. This helps investors understand whether a startup is low, medium, or high risk before investing.\n\nThe system also includes real-time communication using WebSockets, enabling smooth interaction between users. Secure authentication is implemented using JWT to ensure data privacy and user protection.\n\nOverall, FundNest simplifies the investment process by combining AI insights, real-time communication, and a user-friendly interface, making it easier for investors to make informed decisions and for startups to gain visibility.",
+    "tagline": "finance automative predict",
+    "stage": "MVP",
+    "fundingGoal": 500000,
+    "equityOffered": 10,
+    "userId": "2d614e89-afd6-48b6-944f-56e4f93b4f41",
+    "teamMembers": [],
+    "submittedDate": "2026-04-18T10:30:47.644019Z",
+    "status": "approved",
+    "aiAnalysis": {
+      "domain": "Technology",
+      "keywords": [
+        "investment",
+        "startup",
+        "fundnest",
+        "platform",
+        "funding",
+        "risk"
+      ],
+      "technologyKeywords": [],
+      "marketKeywords": [],
+      "riskLevel": "Medium",
+      "riskLabel": "Medium Risk",
+      "startupScore": 95,
+      "confidenceScore": 87.32,
+      "fundingRequirement": 500000.0,
+      "equityOffered": 10,
+      "successProbability": {
+        "probability": 82
+      },
+      "financialProjections": {
+        "year1": {
+          "revenue": 916477,
+          "profit": -91648
+        },
+        "year2": {
+          "revenue": 1787131,
+          "profit": 268070
+        },
+        "year3": {
+          "revenue": 2657784,
+          "profit": 664446
+        }
+      },
+      "investmentScore": 69,
+      "recommendation": "Buy",
+      "summary": [
+        "FundNest \u2013 AI-Powered Startup Investment & Risk Analysis Platform FundNest is an AI-driven web platform designed to connect startups with investors while helping investors make smarter funding decisions using data analysis and machine learning",
+        "The platform allows startups to create profiles, showcase their business ideas, and request funding",
+        "Investors can explore these startups and evaluate their potential using an intelligent risk analysis system"
+      ]
+    }
+  }
+]
